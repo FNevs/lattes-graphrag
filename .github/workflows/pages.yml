@@ -1,0 +1,36 @@
+# Publica o visualizador (pasta site/) no GitHub Pages: https://fnevs.github.io/lattes-graphrag/
+# Roda a cada push na main que altere o site e pode ser disparado à mão na aba Actions.
+# Não executa nenhum script do pipeline nem chama a Azure: só envia os arquivos de site/.
+name: Publicar o visualizador
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
