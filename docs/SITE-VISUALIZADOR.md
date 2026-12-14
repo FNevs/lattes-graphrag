@@ -20,9 +20,16 @@ Complementa a seção 17 do `REGISTRO-EXECUCAO-TCC2.md`.
 .venv\Scripts\python.exe scripts\exportar_site.py runs\v2-npai
 ```
 
-`site/dados/` está no `.gitignore`: tem nomes e textos de currículos reais (LGPD).
-O código do site e as bibliotecas (`site/vendor/`) são versionados; a página funciona
-offline, o que importa para a defesa.
+Desde 14/12/2026 o site é público, no GitHub Pages (<https://fnevs.github.io/lattes-graphrag/>),
+publicado pelo workflow `.github/workflows/pages.yml` a partir de `site/`. Por isso
+`site/dados/` é versionado. Todo texto exportado passa por `scripts/privacidade.py`, que
+remove frases sobre nascimento e nacionalidade (o extrator das versões V0, V1-base e V1-NFC
+ainda mandava esses campos ao modelo) e troca e-mails por um marcador. Depois de exportar,
+confira se nada escapou do filtro. A página mostra um aviso sobre a origem dos dados, com
+link para pedir correção ou remoção por issue. Ela continua funcionando offline, servida
+localmente, e todos os caminhos são relativos (funciona em `/lattes-graphrag/`).
+`versoes.json` indica, em `consultas`, quais versões têm respostas exportadas; a página só
+busca esse arquivo quando ele existe.
 
 ---
 
