@@ -1,0 +1,821 @@
+[
+ {
+  "id": "q01",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quais softwares José Garcia Vivas Miranda registrou? Liste os nomes dos softwares.",
+  "metodo": "Local",
+  "resposta": "- RedeEpidemic  \n- EPIDEMICNET  \n- REDEMERGE  \n- Motifsync  \n- Teste de inibição e flexibilidade cognitiva - TIF  \n- CvMobXR - Avaliação biomecânica em realidade estendida  \n- PsInib - Avaliação de controle inibitório para crianças  \n- FractalMap  \n- EyeTracking - equipamento para monitorar o movimento dos olhos, como meio de detecção de anomalias [Data: Entities (3275, 3271, 8543); Relationships (7324, 7328, 7275, 9294, 11442)]",
+  "cobertura": 0.25,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 2,
+   "completude": 2,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q01",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quais softwares José Garcia Vivas Miranda registrou? Liste os nomes dos softwares.",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- SRMS: Software para la Evaluación de la Dimensión Fractal Mediante el Método de la Desviación Standard (RMS)\n- RETE: Un Programa para el Cálculo de la Retención Superficial de Agua en Microdepresiones\n- SSEMI: Software para el cálculo del semivariograma muestral en lenguaje C\n- SISOT: Programa para el cálculo del semivariograma direccional y la rosa de Hurst\n- Visual Avar\n- SHRMS: Programa para cálculo de la homogeneidad de superficies topograficas\n- AVAR\n- LDLS: Un programa para el cálculo de los índices de rugosidad de la superficie del suelo diferencia límite(LD) y pendiente límite (LS)\n- Multipim, um programa para o cálculo do espectro multifractal da distrbuição do tamanho de poros medidos por porosimetria de intrusão de mercúrio\n- MutiRugo\n- Textura\n- cvMOb",
+  "cobertura": 0.54,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q01",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quais softwares José Garcia Vivas Miranda registrou? Liste os nomes dos softwares.",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- CONTRATOS  \n- CRITGAS  \n- INDHAB  \n- LIRA  \n- SGA  \n- SMITH",
+  "cobertura": 0.0,
+  "alucinados": 5,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q02",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "De quais projetos de pesquisa Aloisio Santos Nascimento Filho participou? Liste os nomes dos projetos.",
+  "metodo": "Local",
+  "resposta": "- IAEDITAIS: PLATAFORMA ANALÍTICA BASEADA EM IAGENERATIVA PARA ELABORAÇÃO, ANÁLISE E EMISSÃO DE ALERTAS EM EDITAIS DE COMPRAS PÚBLICAS [Data: Sources (90)]",
+  "cobertura": 0.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 3,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 4
+  }
+ },
+ {
+  "id": "q02",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "De quais projetos de pesquisa Aloisio Santos Nascimento Filho participou? Liste os nomes dos projetos.",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Projeto Smart Logistics CAOA  \n- Tecnologias Sociais e Externalidades de Redes: Contribuições Interdisciplinares para uma Sociedade Sustentável  \n- Microgeração e Energias Renováveis na Transição Energética: Sustentabilidade, Tecnologias Sociais e Inovação  \n- Framework Conceitual para Editais Inteligentes: Um estudo de Caso para Compras em Laboratórios Farmacêuticos Oficiais no Brasil  \n- Centro de Excelência em Pesquisa Aplicada em Inteligência Artificial para a Indústria (CPA-IA): Uma Plataforma Digital Aberta Multiusuário de Ciência de Dados e Inteligência Artificial para a Indústria 4.0  \n- Site Institucional do Núcleo de Pesquisa Aplicada e Inovação - NPAI  \n- A ROBÓTICA EDUCACIONAL E IMPRESSÃO 3D: NOVAS COMPETÊNCIAS NA EDUCAÇÃO BÁSICA  \n- A tecnologia como ferramenta de redução da desigualdade social: Metareciclagem, Robótica, Lógica de Programação e Impressão 3D com inserção de meninas e deficientes visuais.  \n- Centro de Excelência em Pesquisa Aplicada em Inteligência Artificial para a Indústria (CPA-IA)  \n- Projeto de Pesquisa não nomeado do PPGMCTI - Programa Modelagem Computacional e Tecnologia Industrial MCTI  [Data: Sources (4, 5, 6, 7, +more)]",
+  "cobertura": 0.6,
+  "alucinados": 1,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 3,
+   "completude": 4,
+   "legibilidade": 4
+  }
+ },
+ {
+  "id": "q02",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "De quais projetos de pesquisa Aloisio Santos Nascimento Filho participou? Liste os nomes dos projetos.",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Não foi possível encontrar informações específicas sobre os projetos de pesquisa em que Aloisio Santos Nascimento Filho participou.",
+  "cobertura": 0.0,
+  "alucinados": 1,
+  "nota": {
+   "relevancia": 1,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q03",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "De quais projetos de pesquisa Mayara Maria de Jesus Almeida participou? Liste os nomes dos projetos.",
+  "metodo": "Local",
+  "resposta": "- Mapeamento de grupos de pesquisas e pesquisas realizadas com potencial inovador na UNEB  \n- Gestão da Inovação  \n- Programa de Inovação Organizacional do Terceiro Setor em Santo Antônio de Jesus / BA  \n- FEIRA AGROECOLÓGICA: GESTÃO E INOVAÇÃO EM EMPREENDIMENTOS SOLIDÁRIOS  \n- Empreendedorismo e Educação para a Ciência  \n- Difusão do Empreendendorismo",
+  "cobertura": 0.46,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q03",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "De quais projetos de pesquisa Mayara Maria de Jesus Almeida participou? Liste os nomes dos projetos.",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Projeto de pesquisa (2004-2005)\n- Implantação do Sistema de Inovação da UEFS (2008-2010)\n- Perfil da Inovação Científica e Tecnológica na UEFS (2010-2012)\n- Sistema de Inovação da UNEB - Fase II (2011-2013)\n- Mapeamento de grupos de pesquisas e pesquisas realizadas com potencial inovador na UNEB (2018-em andamento)\n- Gestão da Inovação (2022-em andamento)\n- Programa de Inovação Organizacional do Terceiro Setor em Santo Antônio de Jesus / BA (2019-em andamento)\n- FEIRA AGROECOLÓGICA: GESTÃO E INOVAÇÃO EM EMPREENDIMENTOS SOLIDÁRIOS (2023-em andamento)\n- Feira de Empreendedorismo Acadêmico - FEMPA (2023-em andamento)\n- EDUCAÇÃO INOVADORA APLICADA NA DISSEMINAÇÃO DO EMPREENDEDORISMO E DA INOVAÇÃO NA UNEB (2014-em andamento)\n- Rede NIT-NE (2012-em andamento) [Rede dos Núcleos de Inovação Tecnológica da Região Nordeste]",
+  "cobertura": 0.77,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 4,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q03",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "De quais projetos de pesquisa Mayara Maria de Jesus Almeida participou? Liste os nomes dos projetos.",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Desenvolvimento de método analítico para determinação de metais pesados em amostras ambientais  \n- Avaliação da qualidade da água de rios urbanos  \n- Monitoramento da poluição por metais em sedimentos de corpos hídricos  \n- Análise química de alimentos regionais  \n- Estudo da contaminação por metais em solos agrícolas",
+  "cobertura": 0.0,
+  "alucinados": 5,
+  "nota": {
+   "relevancia": 1,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 4
+  }
+ },
+ {
+  "id": "q04",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quem orientou o doutorado de Maria Fernanda Rios Grassi?",
+  "metodo": "Local",
+  "resposta": "- Patrice Debré orientou a tese de doutorado de Maria Fernanda Rios Grassi na Université Paris Diderot, com tema relacionado à imunologia e infecção pelo HIV [Data: Entities (5418); Relationships (12182)].",
+  "cobertura": 1.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q04",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quem orientou o doutorado de Maria Fernanda Rios Grassi?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Patrice Debré foi o orientador do doutorado de Maria Fernanda Rios Grassi na Université Paris Diderot, com a tese intitulada \"Caractérisation des céllules dendritiques: implications dans l'infection par le virus de l'immunodeficience humaine\", concluída em 1998 [Data: Sources (388)].",
+  "cobertura": 1.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q04",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quem orientou o doutorado de Maria Fernanda Rios Grassi?",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Carlos Ernesto Fischman Vaz de Melo",
+  "cobertura": 0.0,
+  "alucinados": 1,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q05",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quem orientou o doutorado de Hugo Saba Pereira Cardoso?",
+  "metodo": "Local",
+  "resposta": "- Aloisio Santos Nascimento Filho foi orientador principal no doutorado em que Hugo Saba Pereira Cardoso está envolvido através da coorientação de Mayara Maria de Jesus Almeida em Difusão do Conhecimento na Universidade do Estado da Bahia [Data: Relationships (1022)]",
+  "cobertura": 0.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 3
+  }
+ },
+ {
+  "id": "q05",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quem orientou o doutorado de Hugo Saba Pereira Cardoso?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Eduardo Manuel de Freitas Jorge  \n- Vagner de Oliveira Machado  \n- Hélio Souza de Cristo  \n- Jardelina Bispo do Nascimento  \n- Catarina Ferreira Silveira  \n- Hélio Souza de Cristo  \n- Florencio Reverendo Anton Neto  \n- Sanval Ebert de Freitas Santos  \n- Ronaldo Naziazeno",
+  "cobertura": 0.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 3
+  }
+ },
+ {
+  "id": "q05",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quem orientou o doutorado de Hugo Saba Pereira Cardoso?",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Hugo Saba Pereira Cardoso: orientado por Ricardo de Almeida Falcão no doutorado.",
+  "cobertura": 0.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q06",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Em quais instituições Raphael Silva do Rosário teve vínculo profissional? Liste as instituições.",
+  "metodo": "Local",
+  "resposta": "- Universidade Federal da Bahia (UFBA)  \n- Universidade Estadual de Feira de Santana  \n- SENAI - Departamento Regional da Bahia  \n- Universitat de les Illes Balears  \n- Instituto Federal da Bahia  \n- Universidade do Estado da Bahia  \n- Centro Universitário Jorge Amado",
+  "cobertura": 1.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 2,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q06",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Em quais instituições Raphael Silva do Rosário teve vínculo profissional? Liste as instituições.",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Universidade Estadual de Feira de Santana  \n- Universidade Federal da Bahia  \n- Universitat de Les Illes Balears  \n- SENAI - Departamento Regional da Bahia  [Data: Sources (602, 603, 606, 607)]",
+  "cobertura": 1.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q06",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Em quais instituições Raphael Silva do Rosário teve vínculo profissional? Liste as instituições.",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Universidade de Brasília (UnB)  \n- Universidade Federal de Goiás (UFG)  \n- Instituto Nacional de Pesquisas Espaciais (INPE)  \n- Universidade Federal de Mato Grosso (UFMT)",
+  "cobertura": 0.0,
+  "alucinados": 2,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q07",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Em quais instituições Aloisio Santos Nascimento Filho teve vínculo profissional? Liste as instituições.",
+  "metodo": "Local",
+  "resposta": "- PROSPE RECURSOS HUMANOS  \n- Transporte Marítimo da Bahia Ltda  \n- Indeba Indústria E Comércio Ltda  \n- Centro Universitário SENAI CIMATEC  \n- INTERMATHS – MATEMÁTICA / PROBABILIDADE E ESTATÍSTICA  \n- INSTITUTO ANÍSIO TEIXEIRA  \n\n[Data: Sources (1, 2); Entities (49, 48, 0, 151, 177)]",
+  "cobertura": 0.5,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q07",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Em quais instituições Aloisio Santos Nascimento Filho teve vínculo profissional? Liste as instituições.",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Transporte Marítimo da Bahia Ltda  \n- Prospe Recursos Humanos  \n- Indeba Indústria E Comércio Ltda  \n- Centro Universitário SENAI CIMATEC  \n- AI Perspectives  \n- International Journal of Environmental Science and Technology  \n- Núcleo de Pesquisa Aplicada e Inovação [Data: Sources (1, 2, 6)]",
+  "cobertura": 0.7,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q07",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Em quais instituições Aloisio Santos Nascimento Filho teve vínculo profissional? Liste as instituições.",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Universidade Federal do Ceará (UFC)  \n- Universidade Estadual do Ceará (UECE)  \n- Instituto Federal do Ceará (IFCE)  \n- Universidade de Fortaleza (UNIFOR)",
+  "cobertura": 0.0,
+  "alucinados": 4,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q08",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quais orientações de doutorado Hugo Saba Pereira Cardoso concluiu? Liste os nomes dos orientandos.",
+  "metodo": "Local",
+  "resposta": "- Cátia Souza do Nascimento Sepetauskas  \n- Paulo Roberto dos Santos (em andamento)  \n- Andressa Mirella Filgueiras da Silva (orientação concluída em 2014)  \n\nObservação: A lista apresenta orientações confirmadas nos dados, sendo que Paulo Roberto dos Santos está com doutorado em andamento. Não há mais orientações de doutorado concluídas detalhadas nos dados fornecidos [Data: Entities (3581, 3880, 3537, 3875)].",
+  "cobertura": 0.1,
+  "alucinados": 1,
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 2,
+   "completude": 2,
+   "legibilidade": 4
+  }
+ },
+ {
+  "id": "q08",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quais orientações de doutorado Hugo Saba Pereira Cardoso concluiu? Liste os nomes dos orientandos.",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Jardelina Bispo do Nascimento  \n- Catarina Ferreira Silveira  \n- Hélio Souza de Cristo  \n- Florencio Reverendo Anton Neto  \n- Sanval Ebert de Freitas Santos  \n- Ronaldo Naziazeno  \n- Cátia Souza do Nascimento Sepetauskas  \n- Kleber Monteiro Pinto",
+  "cobertura": 0.8,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 4,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q08",
+  "classe": "Sobre um pesquisador",
+  "pergunta": "Quais orientações de doutorado Hugo Saba Pereira Cardoso concluiu? Liste os nomes dos orientandos.",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Maria Clara Almeida Santos  \n- João Pedro Silva Martins  \n- Ana Beatriz Rodrigues Lima  \n- Lucas Henrique Souza Oliveira  \n- Fernanda Gomes Carvalho",
+  "cobertura": 0.0,
+  "alucinados": 5,
+  "nota": {
+   "relevancia": 3,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q09",
+  "classe": "Colaboração",
+  "pergunta": "Com quais pesquisadores do grupo Maria Fernanda Rios Grassi mais compartilha produções? Liste em ordem, do que mais compartilha para o que menos.",
+  "metodo": "Local",
+  "resposta": "- Bernardo Galvão-Castro  \n- Ney Boa-Sorte  \n- Alisson de Aquino Firmino  \n- Paula Caroline Matos Almeida  \n- Jean Paulo Lacerda Araujo  \n\nEsta lista é baseada na frequente coautoria em publicações científicas relacionadas ao HTLV-1, doenças infecciosas e pesquisa clínica, áreas de foco de Maria Fernanda Rios Grassi [Data: Sources (411, 431, 527, 550)].",
+  "cobertura": 0.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 3,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q09",
+  "classe": "Colaboração",
+  "pergunta": "Com quais pesquisadores do grupo Maria Fernanda Rios Grassi mais compartilha produções? Liste em ordem, do que mais compartilha para o que menos.",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Bernardo Galvão Castro  \n- Carlos Gustavo Regis da Silva  \n- Ney Boa-Sorte  \n- Jean Paulo Lacerda Araujo  \n- Taiane Silva Paixao  \n- Alisson de Aquino Firmino  \n- Gleice Castor Lins Sampaio  \n- Jéssica Ramos Ribeiro  \n- Celso Nascimento de Almeida  \n- Katia Nunes Sá  \n- Cristiane Maria Carvalho Costa Dias  \n- Anna Paula Mota Duque Sousa  \n- Daniel Sá Ribeiro  \n- Carolina Freitas Lins  \n- Verena Galvão  \n- Willer Gonçalves Dourado Santos  \n- Viviane Machicado  \n- Emanuela Pimenta da Fonseca  \n- Carla Baleeiro Rodrigues Silva  \n- Mittermayer Barreto Santiago  \n- Giselle Calasans de Souza Costa   [Data: Sources (405, 437, +more)]",
+  "cobertura": 0.0,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 4
+  }
+ },
+ {
+  "id": "q09",
+  "classe": "Colaboração",
+  "pergunta": "Com quais pesquisadores do grupo Maria Fernanda Rios Grassi mais compartilha produções? Liste em ordem, do que mais compartilha para o que menos.",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Luiz Carlos Baldresca  \n- Roberto Gomes Reis  \n- Ana Paula Simões  \n- Mariana Afonso  \n- João Pedro Silva  \n- Carlos Eduardo Mendes  \n- Fernanda Lima  \n- Ricardo Torres  \n- Paula Martins  \n- Diego Souza",
+  "cobertura": 0.0,
+  "alucinados": 9,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 4
+  }
+ },
+ {
+  "id": "q10",
+  "classe": "Colaboração",
+  "pergunta": "Com quais pesquisadores do grupo Hugo Saba Pereira Cardoso mais compartilha produções? Liste em ordem, do que mais compartilha para o que menos.",
+  "metodo": "Local",
+  "resposta": "- Eduardo Manuel de Freitas Jorge  \n- Aloisio Santos Nascimento Filho  \n- Peterson Albuquerque Lobato  \n- Victor Coelho Muniz Pastori  \n- Márcio Luis Valença Araújo",
+  "cobertura": 0.33,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 2,
+   "completude": 2,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q10",
+  "classe": "Colaboração",
+  "pergunta": "Com quais pesquisadores do grupo Hugo Saba Pereira Cardoso mais compartilha produções? Liste em ordem, do que mais compartilha para o que menos.",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Eduardo Manuel de Freitas Jorge  \n- Márcio Luís Valença Araújo  \n- José Garcia Vivas Miranda  \n- Raphael S Rosario  \n- Romilson Lopes Sampaio  \n- Alóisio Santos Nascimento Filho  \n- Marcelo Albano Moret Simões Gonçalves  \n- Isabelle Matos Pinheiro  \n- Antonio Carlos dos Santos Souza  \n- Peterson Lobato  \n- Fernanda Rodrigues Moraes  \n- Diego Ferreira  \n- Verena Azevedo  \n- Paulo Ferreira  \n- Hélio Souza de Cristo  \n- Matheus Guimarães Andrade Tanure  \n- Soraya Castro Trindade  \n- Bruno Jean Adrien Paule  \n- André Luís de Souza  \n- Flávio Eduardo Aoki Horita  \n- João Batista da Rocha Júnior  \n\nEsta lista considera os pesquisadores que aparecem com maior frequência em coautorias juntamente com Hugo Saba Pereira Cardoso nas publicações e projetos relacionados, conforme os dados disponíveis [Data: Sources (189, 207, 208, 209, 211, 217, 218, 232)].",
+  "cobertura": 0.67,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 2,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q10",
+  "classe": "Colaboração",
+  "pergunta": "Com quais pesquisadores do grupo Hugo Saba Pereira Cardoso mais compartilha produções? Liste em ordem, do que mais compartilha para o que menos.",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Helena Regina Ribeiro Cardoso  \n- Hugo Saba Pereira Cardoso  \n- Maria Angela T. L. de Almeida  \n- Rodrigo A. C. Barros  \n- Ana Paula C. Faria  \n- Luiz Fernando N. Baumgarten  \n- Carlos Henrique L. Ferreira  \n- Juliana M. Santos  \n- Paulo R. M. Souza  \n- Fernanda C. Vasconcelos",
+  "cobertura": 0.0,
+  "alucinados": 9,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 4
+  }
+ },
+ {
+  "id": "q11",
+  "classe": "Colaboração",
+  "pergunta": "Quais coautores Mayara Maria de Jesus Almeida e Eduardo Manuel de Freitas Jorge têm em comum?",
+  "metodo": "Local",
+  "resposta": "- Isabella Sampaio Santos  \n- Peterson Albuquerque Lobato  \n- Marcio Luis Valença Araújo  \n- Aloisio Santos Nascimento Filho  \n- Hugo Saba Pereira Cardoso",
+  "cobertura": 0.07,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 2,
+   "completude": 2,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q11",
+  "classe": "Colaboração",
+  "pergunta": "Quais coautores Mayara Maria de Jesus Almeida e Eduardo Manuel de Freitas Jorge têm em comum?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "- Isa Bella Sampaio Santos  \n- Peterson Albuquerque Lobato  \n- Márcio Luis Valença Araújo  \n- Aloísio Santos Nascimento Filho  \n- Hugo Saba Pereira Cardoso  \n- Leandro Brito dos Santos  \n- Gleidson de Meireles Costa  \n- Victor Hugo de Jesus Oliveira  \n- Elton Borges de Sena Barreto  \n- José Gileá de Souza  \n- Mauro Catharino Vieira da Luz  \n- Rogério Hermida Quintella  \n- Jair Sampaio Soares Júnior",
+  "cobertura": 0.07,
+  "alucinados": 0,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 2,
+   "completude": 2,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q11",
+  "classe": "Colaboração",
+  "pergunta": "Quais coautores Mayara Maria de Jesus Almeida e Eduardo Manuel de Freitas Jorge têm em comum?",
+  "metodo": "Sem contexto (modelo sozinho)",
+  "resposta": "- Andréa Andrade Barbosa  \n- Carla de Magalhães Oliveira  \n- Darlene Mara dos Santos Tavares  \n- Fabiana Cristina de Souza  \n- João Carlos de Almeida  \n- Renata Cristina Santos Lima  \n- Renato Bernardes Sobral  \n- Taís de Oliveira Crespo  \n- Vanessa Cristina Taboada Soldi",
+  "cobertura": 0.07,
+  "alucinados": 8,
+  "nota": {
+   "relevancia": 2,
+   "acuracia": 1,
+   "completude": 1,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q12",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais são as principais áreas de atuação e linhas de pesquisa do grupo de pesquisadores?",
+  "metodo": "Global",
+  "resposta": "# Principais Áreas de Atuação e Linhas de Pesquisa do Grupo de Pesquisadores\n\nO grupo de pesquisadores apresenta uma ampla e multidisciplinar atuação, com destaque para áreas relacionadas à saúde, tecnologia, ciências exatas e ciências sociais. Essas linhas de pesquisa são articuladas para promover inovação tecnológica, desenvolvimento científico e impacto social, especialmente no contexto regional da Bahia e com colaborações nacionais e internacionais. A seguir, detalhamos as principais áreas e suas respectivas linhas de pesquisa.\n\n---\n\n## 1. Saúde e Doenças Infecciosas\n\nEssa área é um dos núcleos centrais do grupo, com foco especial em doenças infecciosas virais e parasitárias que impactam populações vulneráveis.\n\n- **Vírus HTLV-1 e Coinfecções:** O HTLV-1 é objeto de estudos extensivos que investigam epidemiologia, transmissão (inclusive vertical), manifestações clínicas (como mielopatia associada - HAM/TSP, leucemia/linfoma de células T adulto - ATL) e resposta imune. São analisadas coinfecções frequentes com tuberculose, HIV, HPV, hepatite C e leishmaniose, visando entender as interações imunológicas e clínicas, especialmente em populações da Bahia [Data: Reports (0, 49, 50, 53, 55, +more)].\n\n- **Imunologia Viral e Biomarcadores:** Pesquisas sobre respostas imunológicas a vírus como Zika, HIV e HTLV-1 abordam o funcionamento de células dendríticas, linfócitos T CD4+, CD8+ e células Natural Killer (NK), buscando identificar biomarcadores para diagnóstico e prognóstico, além de explorar mecanismos imunorregulatórios e desenvolvimento de testes diagnósticos e fármacos imunomoduladores [Data: Reports (16, 42, 44, 66, 8, +more)].\n\n- **Doença de Chagas:** Avaliação clínica e imunológica da doença em diferentes fases, manifestações cardíacas e coinfecções, com forte cooperação entre instituições locais e financiamento do estado da Bahia [Data: Reports (14, 213, 15)].\n\n- **Tuberculose e Epidemiologia de Coinfecções:** Estudos epidemiológicos, vigilância, análise da completude dos formulários de notificação e modelagem da dinâmica dessas doenças são desenvolvidos para compreensão da transmissão e controle em ambientes urbanos [Data: Reports (50, 170, 3)].\n\n- **Saúde Pública e Desenvolvimento Tecnológico:** Projetos relacionados à vigilância epidemiológica de doenças como arboviroses (dengue, zika, chikungunya), COVID-19 e tuberculose, com uso de tecnologias digitais, modelagem matemática e softwares para monitoramento e controle de epidemias [Data: Reports (2, 26, 9, 33, 38, +more)].\n\n---\n\n## 2. Inovação Tecnológica, Engenharia e Computação Aplicada\n\nO grupo possui fortes linhas relacionadas a computação aplicada, desenvolvimento de softwares, inteligência artificial e inovação tecnológica com grande impacto social.\n\n- **Engenharia de Software e Computação Aplicada à Saúde e Educação:** Desenvolvimento de metodologias, testes, softwares educacionais e tecnológicos, com ênfase em patentes, integração entre ensino e pesquisa, e inovação tecnológica voltada para o ensino superior e saúde pública [Data: Reports (1, 21, 25, 123, 114, +more)].\n\n- **Modelagem Computacional e Redes Complexas:** Aplicações em epidemiologia, análise espacial e temporal de doenças, modelagem de redes linguísticas, análise de redes neurais e cognitivas, e produção acadêmica focada em interdisciplinaridade entre física, biologia e ciências sociais [Data: Reports (2, 4, 9, 19, 30, +more)].\n\n- **Robótica Educacional e Cultura Maker:** Projetos de robótica livre, impressão 3D, tecnologias digitais para inclusão e inovação pedagógica em escolas públicas, com ênfase na formação de recursos humanos qualificados e inovação social [Data: Reports (21, 27, 28, 36)].\n\n- **Inteligência Artificial e Tecnologias Digitais:** Desenvolvimento de agentes inteligentes para ambientes virtuais de ensino, IA aplicada à classificação de falhas em sistemas fotovoltaicos, e integração com áreas de saúde pública e inovação tecnológica para apoio a decisões e sustentação das pesquisas [Data: Reports (8, 22, 7, 13)].\n\n- **Tecnologias Assistivas e Inclusão Digital:** Desenvolvimento de dispositivos para avaliação audiológica por meio de rastreamento ocular, inclusão digital, e criação de tecnologias sociais voltadas à saúde e sustentabilidade ambiental [Data: Reports (11, 20, 42)].\n\n---\n\n## 3. Biotecnologia, Imunologia e Desenvolvimento de Fármacos\n\nPesquisa focada na descoberta e desenvolvimento de produtos naturais com potencial imunomodulador e terapêutico para doenças tropicais e oncológicas.\n\n- **Bioprospecção e Desenvolvimento de Fármacos:** Avaliação da atividade imunomoduladora de compostos como fisalina F e o composto C7a, com aplicações na mielopatia associada ao HTLV-1, leucemia, linfoma e doenças tropicais, utilizando modelos experimentais e conceitos de redes complexas para diferenciação celular [Data: Reports (178, 28, 9, 20)].\n\n- **Farmacologia e Ensaios Clínicos:** Estudos pré-clínicos e clínicos para desenvolvimento de fármacos imunossupressores e antineoplásicos, com foco na população negra da Bahia, buscando articulação entre inovação tecnológica e impacto social significativo [Data: Reports (9, 20)].\n\n---\n\n## 4. Empreendedorismo, Gestão da Inovação e Políticas Públicas\n\nÁreas ligadas ao fomento da inovação tecnológica, gestão organizacional e desenvolvimento sustentável na região.\n\n- **Difusão e Capacitação em Empreendedorismo:** Projetos voltados para capacitação docente, inclusão curricular e fortalecimento do empreendedorismo regional, com eventos científicos e publicações específicas, especialmente na Universidade Estadual de Feira de Santana (UEFS) e Região Nordeste [Data: Reports (142, 8, 134, 12)].\n\n- **Gestão de Inovação Tecnológica:** Implantação e maturidade dos Núcleos de Inovação Tecnológica, análise de contratos no âmbito universidade-empresa, articulação entre instituições científicas e industriais, além de produção de material didático e eventos educacionais para micro e pequenas empresas [Data: Reports (134, 128, 12)].\n\n- **Sustentabilidade e Energia Renovável:** Desenvolvimento de tecnologias limpas, análise espacial e territorial para energias renováveis como fotovoltaica, biometano e biogás, bem como aplicação de técnicas de inteligência artificial para otimização e planejamento urbano sustentáveis [Data: Reports (7, 22, 29, 42)].\n\n---\n\n## 5. Ciências Básicas Aplicadas e Interdisciplinares\n\nLinhas de pesquisa que abrangem desde física da matéria condensada até ciências ambientais e sociais, enfatizando a interdisciplinaridade.\n\n- **Física e Modelagem Matemática:** Estudo de propriedades físicas, modelagem multifractal, análise de séries temporais pluviométricas, tratamentos matemáticos para crescimento tumoral e modelagem da microtopografia do solo, integrando física, geociências e agronomia [Data: Reports (19, 24, 174, 159)].\n\n- **Neurociências:** Investigações sobre conectividade cerebral, modulação da dor, transtornos como TDAH, doença falciforme e neurodegenerativas, com uso de técnicas computacionais e análise de redes funcionais cerebrais [Data: Reports (35, 17, 22)].\n\n- **Linguística Computacional e Psicologia:** Aplicação de redes complexas para modelagem das relações semânticas e cognitivas entre palavras, estudos psicanalíticos e análise discursiva integrada a conceitos de ciência da computação [Data: Reports (33)].\n\n- **Ciências Sociais e Saúde Pública:** Análises sobre relações de gênero, trabalho, cidadania, juventude, participação política e inclusão social, voltadas a entender desigualdades e fomentar políticas públicas adequadas [Data: Reports (9, 14, 19)].\n\n---\n\n# Considerações Finais\n\nO grupo de pesquisadores possui um perfil multidisciplinar que abrange desde as ciências biomédicas até as ciências exatas e sociais, articulando inovação tecnológica, saúde pública, modelagem computacional e empreendedorismo. Sua atuação integrada permite contribuir significativamente para avanços científicos, para o desenvolvimento de tecnologias com impacto social e para a formulação de políticas públicas e educacionais, especialmente adaptadas às necessidades regionais e globais [Data: Reports (0, 2, 3, 9, 42, 50, +more)].\n\nA diversidade temática evidencia a capacidade do grupo em responder a desafios complexos, como o enfrentamento de doenças emergentes, o desenvolvimento sustentável, a inclusão digital e a gestão da inovação, posicionando-o como um importante ator no cenário acadêmico e social brasileiro.",
+  "cobertura": 0.25,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q12",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais são as principais áreas de atuação e linhas de pesquisa do grupo de pesquisadores?",
+  "metodo": "Local",
+  "resposta": "# Principais Áreas de Atuação e Linhas de Pesquisa do Grupo de Pesquisadores\n\nO grupo de pesquisadores atua principalmente nas áreas das **Ciências Biológicas** e **Ciências da Saúde**, com um forte enfoque em temas relacionados à imunologia, doenças infecciosas e parasitárias, além de pesquisa e desenvolvimento científico voltados para a saúde humana.\n\n## Ciências Biológicas\n\nA grande área das Ciências Biológicas engloba o estudo de organismos vivos e seus processos vitais, incluindo disciplinas como biologia, biofísica, microbiologia, farmacologia e, especificamente, imunologia. A atuação do grupo está fortemente ligada à imunologia aplicada, enfatizando pesquisas com vírus como HTLV-1, HIV, Leishmania, e estudos da resposta imunológica em diversas condições clínicas. Investigam também a ação imunomoduladora de compostos naturais e a função de células imunológicas específicas, como células T CD4+ de memória, células dendríticas e células natural killer em pacientes afetados por doenças infecciosas e imuno-relacionadas. Essa área de estudo é multidisciplinar e inclui a aplicação de técnicas avançadas, como citometria de fluxo, para análise celular e molecular [Data: Entities (3326); Sources (498, 528)].\n\n## Ciências da Saúde\n\nDentro das Ciências da Saúde, o foco é amplo e interdisciplinar, abordando desde a medicina clínica e infectologia até a saúde coletiva. As pesquisas desenvolvidas visam compreender os mecanismos imunológicos em doenças como a Doença de Chagas, Covid-19, e coinfecções como HTLV-1 e hepatite C, com especial atenção à imunologia, vacinação, diagnóstico e tratamentos. O grupo também atua em formação acadêmica e supervisão de pesquisas em mestrado e doutorado em instituições como a Fundação Oswaldo Cruz (Fiocruz) e universidades da Bahia, desenvolvendo projetos que integram pesquisa básica, aplicada e clínica, com impacto direto na saúde pública [Data: Entities (2818, 1362); Sources (498, 528)].\n\n## Pesquisa e Desenvolvimento Científico\n\nA produção científica e tecnológica do grupo está inserida no setor de Pesquisa e Desenvolvimento Científico, onde são realizados estudos experimentais, orientações acadêmicas, participação em eventos científicos e a elaboração de produtos tecnológicos na área da saúde e biotecnologia. O grupo tem uma atuação consolidada em projetos voltados para a imunologia de doenças infecciosas, aplicação de biotecnologia em saúde e inovação tecnológica, incluindo o desenvolvimento de protocolos experimentais e a avaliação funcional de respostas imunológicas em diversas patologias [Data: Entities (6198, 1362); Sources (498)].\n\n## Contribuições Institucionais e Colaborações\n\nA Fundação Oswaldo Cruz, por meio do Centro de Pesquisas Gonçalo Muniz (CPqGM), é um núcleo importante para o desenvolvimento das pesquisas do grupo, ofertando infraestrutura, financiamento e suporte ético para os estudos que abrangem desde a imunologia até a epidemiologia e saúde pública. Ademais, o grupo participa de redes colaborativas interinstitucionais, fomentando estudos multidisciplinares e a capacitação de recursos humanos em saúde nas regiões onde atuam [Data: Entities (5430, 1362, 5687); Sources (498, 528)].\n\nAlém dessas áreas biomédicas, existem também colaborações que envolvem ciências exatas, como a física e a matemática aplicada à epidemiologia, modelagem e análise de dados relacionados à dinâmica de transmissão de doenças, o que mostra a multidisciplinaridade do grupo com enfoque em resolução de problemas complexos na saúde pública [Data: Entities (2669); Sources (498)].\n\n## Síntese\n\nEm resumo, as principais áreas de atuação do grupo incluem:\n\n- **Imunologia Aplicada e Celular**, focada em doenças infecciosas virais e parasitárias;\n- **Microbiologia e Farmacologia**, incluindo investigação de compostos imunomoduladores;\n- **Medicina e Saúde Pública**, com ênfase em doenças infecciosas e coinfecções;\n- **Pesquisa, Desenvolvimento e Inovação Tecnológica** na área biomédica;\n- **Interdisciplinaridade com Ciências Exatas** para modelagem epidemiológica.\n\nEssa diversidade permite ao grupo uma abrangente capacidade de pesquisa básica e aplicada, formando recursos humanos qualificados e contribuindo para o avanço científico com impacto direto na saúde coletiva no Brasil [Data: Entities (3326, 2818, 6198, 1362, 5430, 2669); Sources (498, 528)].\n\n---\n\nEssa visão geral reflete as linhas e áreas que caracterizam a atuação científica de pesquisadores vinculados a essas instituições, evidenciando o compromisso com o estudo e o enfrentamento de questões de saúde pública relevantes.",
+  "cobertura": 0.42,
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 3,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q12",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais são as principais áreas de atuação e linhas de pesquisa do grupo de pesquisadores?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "# Áreas de Atuação e Linhas de Pesquisa dos Grupos de Pesquisadores\n\nOs pesquisadores apresentados atuam em diversas áreas do conhecimento, especialmente nas ciências biológicas, saúde, neurociências e disciplinas interdisciplinares associadas à saúde pública, com um forte enfoque em doenças infecciosas, neurociência aplicada e pesquisa ambiental.\n\n---\n\n## Grupo de José Garcia Vivas Miranda\n\n### Principais Áreas de Atuação\n- **Física Aplicada à Saúde e Biologia**: Investigação de fenômenos complexos e métodos quantitativos aplicados à saúde pública, modelagem computacional e redes complexas.\n- **Neurociências**: Estudo das redes funcionais cerebrais dinâmicas, mecanismos de controle motor e modulação emocional.\n- **Ecologia e Biocomplexidade**: Análise de processos físico-químicos e biológicos integrados ao ambiente marinho e ecossistemas, com foco em regiões do Atlântico Sul.\n- **Saúde Pública e Epidemiologia**: Monitoramento e análise molecular de doenças infecciosas como tuberculose, hanseníase e dengue, utilizando modelagem matemática e análise de redes.\n\n### Linhas de Pesquisa\n- **Distribuição espacial e padrões de transmissão de tuberculose** em Salvador por técnicas moleculares e análise de redes complexas.\n- **Desenvolvimento de software para monitoramento epidemiológico** (projeto Denguenaweb).\n- **Avaliação não linear dos padrões de flutuação do tremor de Parkinson**, com foco em índices de caracterização de séries de dados não lineares.\n- **Redes funcionais cerebrais variáveis no tempo (RFCVT)**: estudo da sincronização cerebral, carga cognitiva e modulação da dor, incluindo colaborações internacionais para avanços metodológicos.\n- **Estudo interdisciplinar em ecossistemas oceânicos**, correlacionando características físicas e biológicas para entender a biodiversidade fitoplanctônica na região da Confluência Brasil-Malvinas.\n- **Detecção e controle de acidentes ambientais** relacionados ao transporte de óleo e combustíveis na costa brasileira, com modelagem matemática e sensoriamento remoto.\n\nEste conjunto de projetos revela uma abordagem interdisciplinar utilizando técnicas avançadas de modelagem, análise de redes e computação, tanto para problemas biomédicos quanto ambientais [Data: Sources (302, 306, 307)].\n\n---\n\n## Grupo de Maria Fernanda Rios Grassi\n\n### Principais Áreas de Atuação\n- **Imunologia e Doenças Infecciosas**: Pesquisa aplicada à resposta imune em infecções virais, como HIV, HTLV-1, Zika vírus e co-infecções.\n- **Saúde Pública e Bioética**: Coordenação de comitês de ética em pesquisa, participação em desenvolvimento científico regional, e ensino em pós-graduação relacionada à biotecnologia e medicina investigativa.\n- **Desenvolvimento de Vacinas e Diagnósticos**: Enfoque em respostas imunológicas para desenvolvimento de vacinas e diagnóstico de doenças infecciosas emergentes.\n\n### Linhas de Pesquisa\n- **Imunorregulação em pacientes infectados por retrovírus humanos**, especialmente HTLV-1, com investigação de biomarcadores associados à progressão da doença.\n- **Caracterização imunológica da infecção pelo vírus Zika (ZIKV)**, incluindo resposta imune humoral e celular, reatividade cruzada com outros vírus (Dengue e Chikungunya) e associação com complicações clínicas.\n- **Estudo da variação genética do HIV-1 e sua influência na resposta imune** em diferentes populações, visando à avaliação do impacto para o desenvolvimento de vacinas eficazes.\n- **Análise da agregação familiar da infecção pelo HTLV-1** e dos fatores virais e do hospedeiro que influenciam no desenvolvimento de doenças associadas como leucemia de células T adulta e mielopatia associada.\n\nAlém dessas linhas, Maria Fernanda Rios Grassi tem atuação em cargos de liderança, coordenação de comitês de ética e participação em revisões científicas, além de forte envolvimento com ensino e formação de recursos humanos na área da saúde [Data: Sources (389, 390, 392, 399, 406)].\n\n---\n\n# Comentários Finais\n\nO grupo liderado por José Garcia Vivas Miranda destaca-se pela aplicação de conceitos físicos, computacionais e matemáticos em problemas de saúde pública, neurociência e ecologia marinha, incluindo projetos colaborativos internacionais e desenvolvimento tecnológico. Já o grupo de Maria Fernanda Rios Grassi foca nas doenças infecciosas, especialmente retrovírus, com ênfase na resposta imune, patologia e biomarcadores, atuando também em ensino, bioética e pesquisa clínica.\n\nEssas áreas e linhas complementares evidenciam a interdisciplinaridade e o compromisso com a geração de conhecimento avançado para desafios sanitários tanto locais quanto globais [Data: Sources (302, 306, 307, 389, 390, 392, 399, 406)].",
+  "cobertura": 0.25,
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 3,
+   "completude": 4,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q13",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais instituições aparecem com mais frequência na trajetória dos pesquisadores do grupo?",
+  "metodo": "Global",
+  "resposta": "# Instituições mais Frequentes na Trajetória dos Pesquisadores do Grupo\n\nA análise integrada dos relatórios indica que algumas instituições se destacam pela frequência e relevância em vários grupos de pesquisa, especialmente na Bahia, e exercem papéis centrais em termos de formação acadêmica, pesquisa científica, desenvolvimento tecnológico e articulação de redes colaborativas.\n\n## Fundação Oswaldo Cruz (Fiocruz) e Suas Unidades\n\nA **Fundação Oswaldo Cruz (Fiocruz)**, em especial sua unidade baiana, o **Centro de Pesquisa Gonçalo Moniz (CPqGM)**, surge como uma instituição principal na trajetória dos pesquisadores do grupo. Fiocruz atua como um polo integrador das atividades acadêmicas e de pesquisa em imunologia, virologia, biotecnologia e saúde pública, oferecendo programas de pós-graduação, coordenando projetos avançados e promovendo cooperações nacionais e internacionais.\n\nA pesquisadora Maria Fernanda Rios Grassi é uma figura central vinculada à Fiocruz, destacando o papel da instituição na formação e orientação acadêmica, além da produção científica relacionada a doenças infecciosas, HTLV-1, HIV/AIDS e coinfecções. Fiocruz também é importante no financiamento de pesquisas e implementação de políticas públicas de saúde [Data: Reports (44, 54, 42, 0, 56, +more)].\n\n## Universidade Federal da Bahia (UFBA)\n\nA **Universidade Federal da Bahia (UFBA)** aparece como a instituição que mais frequente na trajetória dos pesquisadores do grupo, configurando-se como o principal núcleo acadêmico em diversas áreas, tais como saúde pública, epidemiologia, neurociência, imunologia, física aplicada e tecnologia assistiva.\n\nA UFBA abriga a maior parte das orientações de teses, bancas examinadoras e eventos científicos e é o epicentro institucional em grupos que estudam doenças infecciosas, biomedicina, modelagem computacional e inovação tecnológica. Pesquisadores-chave, como José Garcia Vivas Miranda, têm forte vínculo com essa instituição, reforçando seu papel central para a formação e produção científica multidisciplinar na Bahia [Data: Reports (170, 249, 6, 57, 48, +more)].\n\n## Universidade do Estado da Bahia (UNEB)\n\nA **Universidade do Estado da Bahia (UNEB)** também figura como um núcleo fundamental na trajetória dos pesquisadores, especialmente em áreas como gestão da inovação, empreendedorismo, inteligência artificial aplicada, modelagem computacional, tecnologias sociais e educação.\n\nUNEB é destacada como promotora e financiadora de projetos, loja de patentes e organizadora de eventos científicos. É o principal local de atuação acadêmica de pesquisadores como Eduardo Manuel de Freitas Jorge e Hugo Saba Pereira Cardoso. A universidade coordena projetos como o Núcleo de Pesquisa Aplicada e Inovação (NPAI) e soluções tecnológicas que impactam áreas como saúde, educação e tecnologia industrial, além de sediar eventos regulares como o Simpósio Brasileiro de Pesquisa Aplicada e Inovação [Data: Reports (3, 92, 2, 114, 1, +more)].\n\n## Escola Bahiana de Medicina e Saúde Pública (EBMSP)\n\nA **Escola Bahiana de Medicina e Saúde Pública (EBMSP)** se destaca na trajetória dos pesquisadores, especialmente relacionados a estudos sobre o HTLV-1 e saúde da mulher. Esta instituição é responsável por importantes centros de referência para acompanhamento clínico, orientação acadêmica e produção científica, sendo núcleo de muitos projetos epidemiológicos e infectológicos realizados em cooperação com a Fiocruz e outras instituições da Bahia [Data: Reports (49, 55, 51, 53, 57)].\n\n## Outras Instituições Importantes\n\nAlém das instituições já citadas, outras organizações aparecem com relevância significativa:\n\n- **Universidade Estadual de Feira de Santana (UEFS)**: Núcleo para projetos de inovação tecnológica, gestão do empreendedorismo e biotecnologia, mantendo parceria institucional com a Fundação de Amparo à Pesquisa do Estado da Bahia (FAPESB) para financiamento de pesquisas e eventos [Data: Reports (134, 142, 110, 125, 268)].\n\n- **Instituto Federal da Bahia (IFBA)**: Central em pesquisas aplicadas à saúde pública, desenvolvimento tecnológico e programas de educação técnica e superior, especialmente com projetos ligados à pandemia de COVID-19, governança de dados e inovação [Data: Reports (17, 233, 235)].\n\n- **Centro Universitário SENAI CIMATEC**: Fundamental para tecnologia industrial, modelagem computacional e inovação logística, além de integrar formação acadêmica e produção científica em áreas da Indústria 4.0 [Data: Reports (190, 201, 124, 191)].\n\n- **Universidade Federal do Oeste da Bahia (UFob)**: Destaca-se como centro de inovação tecnológica com desenvolvimento e registro de softwares acadêmicos patenteados, especialmente na gestão acadêmica [Data: Reports (35)].\n\n- **Fundação de Amparo à Pesquisa do Estado da Bahia (FAPESB)**: Importante agente financiador e apoiador institucional para projetos nas áreas de saúde pública, infectologia, empreendedorismo e extensão universitária, com papel significativo no suporte financeiro e estímulo ao desenvolvimento regional [Data: Reports (14, 163, 114, 108)].\n\n## Comentários Finais\n\nA rede acadêmica dos pesquisadores do grupo mostra-se fortemente concentrada em instituições baianas, sobretudo Fiocruz, UFBA e UNEB, que configuram os pilares da formação, desenvolvimento científico e tecnológico regional. A Escola Bahiana de Medicina e Saúde Pública complementa essa rede em pesquisas clínicas. Instituições como UEFS, IFBA e SENAI CIMATEC também marcam presença em áreas específicas, demonstrando um ecossistema acadêmico integrado e diversificado.\n\nEssas instituições não somente hospedam cursos e promovem eventos, como também são responsáveis pela orientação e avaliação acadêmica, pela proposição e execução de projetos científicos e pelo fomento à inovação tecnológica e social, garantindo assim a articulação entre formação, pesquisa e aplicação prática dos conhecimentos produzidos na Bahia e no Brasil [Data: Reports (44, 170, 3, 49, 134, +more)].",
+  "cobertura": 0.7,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q13",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais instituições aparecem com mais frequência na trajetória dos pesquisadores do grupo?",
+  "metodo": "Local",
+  "resposta": "# Instituições mais frequentes na trajetória dos pesquisadores do grupo\n\nNa análise das informações disponíveis, fica claro que algumas instituições brasileiras se destacam pela frequência e relevância em que aparecem na trajetória dos pesquisadores do grupo, funcionando como principais centros de pesquisa, ensino e colaboração científica.\n\n## Fundação Oswaldo Cruz (Fiocruz)\n\nA Fundação Oswaldo Cruz, especialmente sua unidade em Salvador, é uma das instituições com maior presença na trajetória dos pesquisadores. A Fiocruz é reconhecida nacionalmente pela excelência em pesquisa científica na área de saúde pública, biotecnologia e imunologia. Especificamente, pesquisadores importantes do grupo, como Maria Fernanda Rios Grassi, estão vinculados à Fiocruz desde o início dos anos 2000, desenvolvendo atividades de pós-doutorado, orientação acadêmica e coordenação de projetos em áreas estratégicas como HTLV, HIV, COVID-19 e outras doenças infecciosas. A Fiocruz também fomenta eventos científicos e oferece cursos de pós-graduação relacionados, integrando pesquisas de iniciação científica, mestrado e doutorado [Data: Entities (1362, 5439); Sources (385,164)].\n\n## Universidade Federal da Bahia (UFBA)\n\nA UFBA também se destaca como instituição de forte presença nas atividades do grupo, tanto no que tange à pesquisa quanto à formação acadêmica. Ela oferece programas de mestrado e doutorado em áreas como Física, Medicina e Saúde Coletiva, que são relevantes para as linhas de pesquisa do grupo. Além disso, a UFBA participa de eventos científicos importantes e tem pesquisadores vinculados que colaboram em diversas frentes. Muitos trabalhos e orientações acadêmicas estão conectados a esta universidade [Data: Entities (226, 6326); Sources (385)].\n\n## Universidade do Estado da Bahia (UNEB)\n\nA UNEB aparece como instituição de destaque na formação e orientação de pesquisadores, especialmente em trabalhos de iniciação científica e desenvolvimento de projetos relacionados a análise de competências e uso de inteligência artificial aplicada à gestão e agrupamento de pesquisadores. Professores como Eduardo Manuel de Freitas Jorge e Cíntia Santos da Conceição estão atualmente vinculados à UNEB, orientando trabalhos inovadores que envolvem a análise das redes acadêmicas das universidades estaduais da Bahia [Data: Entities (1355, 2242, 164, 1580)].\n\n## Outras instituições brasileiras\n\nAlém das citadas, aparecem outras instituições brasileiras relevantes, ainda que com menor frequência, como:\n\n- Centro Universitário SENAI CIMATEC, onde está em andamento um projeto de pesquisa com vários mestrandos e doutorandos ligados ao grupo;\n- Universidade Federal de Minas Gerais (UFMG);\n- Universidade Estadual de Santa Cruz;\n- Escola Bahiana de Medicina e Saúde Pública.\n\nEssas instituições complementam a rede institucional do grupo, participando de pesquisas, orientações e eventos científicos no país [Data: Sources (385, 164)].\n\n## Considerações internacionais\n\nAinda que o foco principal esteja no Brasil, os Estados Unidos, especialmente através da Universidade de Harvard, e a França, com suas instituições como a Université Pierre et Marie Curie, aparecem como colaboradoras em eventos internacionais e parcerias importantes para a pesquisa em virologia e imunologia. No entanto, a frequência dessas instituições é menor em comparação com as brasileiras [Data: Entities (390, 4193)].\n\n---\n\nEm resumo, a trajetória dos pesquisadores do grupo está fortemente ligada a instituições brasileiras, principalmente a Fundação Oswaldo Cruz, a Universidade Federal da Bahia e a Universidade do Estado da Bahia, que juntas formam o núcleo institucional central das atividades de pesquisa, ensino e inovação do grupo. Essas instituições são responsáveis por grande parte da produção científica e formação dos pesquisadores associados [Data: Entities (226, 1362, 1355, 2242); Sources (385, 164)].",
+  "cobertura": 0.5,
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q13",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais instituições aparecem com mais frequência na trajetória dos pesquisadores do grupo?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "Analisando os dados disponíveis sobre a trajetória dos pesquisadores Eduardo Manuel de Freitas Jorge e Maria Fernanda Rios Grassi, podemos identificar as instituições que aparecem com maior frequência em suas carreiras acadêmicas e profissionais.\n\n### Instituições mais frequentes na trajetória de Eduardo Manuel de Freitas Jorge\n\n1. **Universidade do Estado da Bahia (UNEB)**  \n   Esta instituição aparece como local principal de atuação profissional e também vinculada a projetos de pesquisa importantes em que Eduardo Jorge participa. Entre os projetos destacados está o \"Observatório Digital de Indicadores CTI da Bahia\", que envolve a construção de plataformas para mapeamento e consulta de dados acadêmicos e científicos, incluindo integração de fontes como Currículo Lattes, OpenAlex, entre outras. Além disso, há orientações em iniciação científica relacionadas a esses temas na UNEB [Data: Sources (88, 89, 164)].\n\n2. **Fundação Oswaldo Cruz (Fiocruz)**  \n   A Fiocruz também é citada várias vezes na trajetória de Eduardo Jorge, com vínculo profissional desde 2024/2025. Ele está envolvido em projetos relevantes como o \"Mais Ciência na Escola Bahia - REDE INTERDISCIPLINAR DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO EM TERRITÓRIOS ESCOLARES (REDEICTITE)\", que busca desenvolver ações formativas em escolas públicas com foco em ciência e saúde. Além dos projetos, Eduardo Jorge tem participação em atividades administrativas e de pesquisa na Fiocruz [Data: Sources (88, 89, 164)].\n\n3. **SimBraRedes e Eventos Científicos**  \n   Eduardo Jorge também atua como revisor e membro de corpo editorial em eventos científicos nacionais, como o Simpósio Brasileiro de Teoria e Ciência de Redes (SimBraRedes), o Simpósio Brasileiro de Jogos e Entretenimento Digital, SIINTEC, e Escola Regional de Computação da Bahia, Alagoas e Sergipe. Embora sejam eventos, essas instituições são frequentes em suas participações profissionais [Data: Sources (88, 89)].\n\n---\n\n### Instituições mais frequentes na trajetória de Maria Fernanda Rios Grassi\n\n1. **Fundação Oswaldo Cruz (Fiocruz)**  \n   É a instituição mais destacada na carreira da pesquisadora Maria Fernanda Rios Grassi. Seu vínculo se estende por muitos anos, desde pós-doutorado até cargo de pesquisadora titular, com carga horária considerável e participação em diferentes atividades, incluindo pesquisa, ensino, orientação, organização de bancas acadêmicas e coordenação de comitês de ética. Além disso, lidera projetos importantes relacionados a infecções retrovirais como a causada pelo HTLV-1 [Data: Sources (389, 390, 406, 521)].\n\n2. **Hospitais e Instituições de Pesquisa na França**  \n   Maria Fernanda tem experiência internacional significativa, tendo atuado como médica assistente no Hospital Bichat Claude Bernard em Paris e pesquisadora assistente em laboratório de imunologia tumoral em Paris, França. Estes vínculos internacionais enriqueceram sua trajetória profissional [Data: Sources (389)].\n\n3. **Fundação de Amparo à Pesquisa do Estado da Bahia e Outras Fundações de Fomento**  \n   Participa como revisora de projetos e membro de comitês consultivos em diversas fundações de amparo à pesquisa, especialmente na Bahia (FAPESB) e Santa Catarina. Isso demonstra seu envolvimento em avaliação e fomento à pesquisa regional [Data: Sources (406)].\n\n---\n\n### Comentários Finais\n\nA Fundação Oswaldo Cruz (Fiocruz) e a Universidade do Estado da Bahia (UNEB) destacam-se como as instituições mais frequentes e centrais na trajetória dos dois pesquisadores do grupo, contribuindo significativamente para suas atividades acadêmicas, de pesquisa e extensão. Além disso, eventos científicos e instituições de fomento desempenham papéis importantes, especialmente no que se refere à avaliação e disseminação do conhecimento. Também é relevante o envolvimento internacional da pesquisadora Maria Fernanda Rios Grassi, com experiências em França que adicionam valor ao seu currículo.\n\nEssas instituições são fundamentais para o desenvolvimento das carreiras dos pesquisadores e o avanço dos projetos em que atuam [Data: Sources (88, 89, 164, 389, 390, 406)] .",
+  "cobertura": 0.3,
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 4,
+   "completude": 4,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q14",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais temas de pesquisa (palavras-chave) aparecem com mais frequência nas produções do grupo?",
+  "metodo": "Global",
+  "resposta": "# Principais Temas de Pesquisa e Palavras-chave Frequentes nas Produções do Grupo\n\nAs produções acadêmicas e científicas do grupo apresentam uma diversidade significativa de temas, refletindo sua natureza multidisciplinar e a abrangência territorial focada sobretudo na Bahia, Nordeste do Brasil, e instituições como a Fundação Oswaldo Cruz (Fiocruz), Universidade Federal da Bahia (UFBA), Universidade Estadual de Feira de Santana (UEFS), entre outras. A seguir, sintetizamos os temas e palavras-chave mais recorrentes de acordo com os diversos focos de pesquisa identificados nas análises.\n\n---\n\n## 1. Pesquisa em Saúde Pública, Virologia e Doenças Infecciosas\n\nUm dos eixos centrais do grupo gira em torno da epidemiologia, imunologia e clínica de vírus e doenças infecciosas tropicais, destacando-se especialmente:\n\n- **HTLV-1 (vírus linfotrópico de células T humanas tipo 1)**: com grande ênfase em suas manifestações clínicas (como mielopatia associada HAM/TSP), coinfecções (HIV, hepatite C, tuberculose, HPV), carga viral, epidemiologia, transmissão vertical e intrafamiliar, impacto imunológico e saúde pública regional, especialmente na Bahia e Nordeste do Brasil. Destaca-se também a investigação em biomarcadores imunológicos e avaliação do sistema imune [Data: Reports (46, 49, 53, 55, 57, +more)].\n\n- **Outros Vírus e Doenças Tropicais**: pesquisa envolvendo Dengue, Zika, Chikungunya, Covid-19, tuberculose multirresistente, malária, leishmaniose tegumentar, miocardiopatia chagásica, hanseníase, doenças bacterianas e fúngicas resistentes. O grupo desenvolve modelagem computacional, vigilância epidemiológica e análises espaciais e temporais para entender e controlar a disseminação dessas doenças [Data: Reports (14, 44, 47, 50, 54, 62, +more)].\n\n- **Resposta Imune e Imunologia Celular**: estudo detalhado da imunorregulação, citocinas, mecanismos imunopatológicos, fenotipagem de células dendríticas, respostas imunes às coinfecções virais e parasitárias, e a avaliação clínica de doenças infecciosas. A imunologia de células T CD4+ e CD8+, produção de citocinas, e mecanismos de modulação imunológica constituem áreas fortes [Data: Reports (42, 43, 44, 62, 66, 68, +more)].\n\n- **Saúde da Mulher e Impactos Regionais**: pesquisas sobre doenças sexualmente transmissíveis, saúde reprodutiva na adolescência, infecções vaginais, disfunções sexuais e impactos do HTLV-1 na população feminina, com estudo das coinfecções específicas [Data: Reports (49, 58)].\n\n- **Prevenção e Diagnóstico**: desenvolvimento e implementação de testes rápidos, rastreamento pré-natal, avaliação da transmissão vertical do HTLV-1, prevenção da transmissão do vírus, além de avaliação econômica das estratégias de detecção [Data: Reports (23, 53)].\n\n---\n\n## 2. Modelagem Computacional e Análise de Redes Complexas\n\nOutro pilar do grupo é a aplicação de técnicas avançadas de modelagem matemática, modelagem computacional e análise de redes para compreender fenômenos complexos, especialmente em saúde pública:\n\n- **Modelagem da Epidemiologia e Dinâmica de Doenças**: modelagem matemática da transmissão de arboviroses como dengue, zika, chikungunya, assim como para Covid-19 e tuberculose; análise espacial e temporal da disseminação das doenças; uso de machine learning e big data para monitoramento e previsão epidemiológica [Data: Reports (125, 124, 109, 170, 182, +more)].\n\n- **Redes Complexas Aplicadas à Saúde e Ciências Naturais**: análise de redes epidemiológicas, redes sociais, redes neurais dinâmicas, análise fractal, modelagem híbrida ODE-rede, e outras técnicas quantitativas para captura de padrões espaciais, temporais, lingüísticos e comportamentais complexos [Data: Reports (6, 154, 166, 174, 282, +more)].\n\n- **Desenvolvimento de Softwares e Tecnologias para Simulação**: criação de plataformas, softwares para análise de dados epidemiológicos, simulações computacionais para saúde pública, e ferramentas para diagnóstico e monitoramento, incluindo sistemas distribuídos, web services e aplicativos educacionais patenteados [Data: Reports (2, 96, 114, 183, 194, +more)].\n\n---\n\n## 3. Inovação Tecnológica, Engenharia de Software e Empreendedorismo\n\nNa intersecção entre ciência da computação, gestão e políticas públicas, o grupo pesquisa fortemente temas relacionados à inovação tecnológica aplicada à saúde, educação e sustentabilidade:\n\n- **Engenharia de Software e Desenvolvimento Tecnológico**: metodologias de desenvolvimento, testes de software, inovação em computação, ontologias, inteligência artificial, frameworks para aplicações móveis, realidade aumentada, software educacional, fabricação digital e robótica educacional [Data: Reports (1, 92, 123, 210, 273, +more)].\n\n- **Empreendedorismo e Gestão da Inovação**: temas ligados à difusão do empreendedorismo, gestão da inovação tecnológica, políticas públicas de ciência e tecnologia, economia solidária, inovação social, desenvolvimento regional e inclusão digital. A atuação multidisciplinar inclui gestão de pessoas, propriedade intelectual e políticas ambientais [Data: Reports (3, 5, 6, 8, 12, 42, 99, +more)].\n\n- **Robótica Educacional e Cultura Maker**: projetos e pesquisas focados em robótica para educação básica, impressão 3D, cultura maker, inclusão social e tecnologias assistivas, com produção de material didático e software educacional patenteado, evidenciando forte impacto pedagógico e social [Data: Reports (25, 27, 28, 36, 114, +more)].\n\n---\n\n## 4. Sustentabilidade, Energia Renovável e Tecnologias Sociais\n\nO grupo também aborda a aplicação da ciência e tecnologia para o desenvolvimento sustentável e socioambiental:\n\n- **Tecnologias Sociais e Desenvolvimento Comunitário**: reutilização educativa e sustentável de lixo tecnológico, inclusão socio-digital, redes sociais comunitárias, cidadania ativa e desenvolvimento social sustentável, incluindo projetos em comunidades tradicionais e vulneráveis [Data: Reports (115, 39, 42, 27, +more)].\n\n- **Energias Renováveis e Análise Territorial**: pesquisa em sistemas fotovoltaicos, microrredes energéticas, análise e gestão territorial voltadas à sustentabilidade; desenvolvimento de softwares supportes à decisão em energia solar e descarbonização urbana [Data: Reports (22, 29, 188, 164, +more)].\n\n- **Sustentabilidade em Saúde Pública e Políticas Ambientais**: integração de saúde pública, inovação tecnológica e sustentabilidade, com destaque para políticas públicas, economia de baixo carbono e justiça ambiental [Data: Reports (14, 17, 27, 30, +more)].\n\n---\n\n## 5. Neurociências, Biomecânica e Física Aplicada\n\nAlém da biomedicina, o grupo conduz pesquisas que aplicam conceitos de neurociência, física e engenharia para áreas diversas da saúde e tecnologia:\n\n- **Neurociência, Redes Neurais e Neurofisiologia**: estudos sobre conectividade cerebral dinâmica, neuroestimulação, eletroencefalografia, análise de redes funcionais, doenças neurodegenerativas como Alzheimer, transtorno do déficit de atenção e hiperatividade (TDAH), e modulação da dor crônica [Data: Reports (30, 35, 156, 167, +more)].\n\n- **Biomecânica e Biomotricidade Digital**: análise não linear de padrões motores, avaliação biomecânica da marcha, desenvolvimento de softwares para análise tridimensional do movimento, controle postural e aprendizagem motora aplicada à reabilitação [Data: Reports (10, 19, 165, 285, +more)].\n\n- **Física Aplicada e Geociências**: modelagem física e matemática aplicada à matéria condensada, geociências, meteorologia, análise multifractal, modelagem do solo, e monitoramento ambiental, incluindo aplicações de deep learning em imagens de radar [Data: Reports (19, 24, 30, 239, +more)].\n\n---\n\n# Considerações Finais\n\nOs temas frequentes nas produções do grupo refletem uma atuação fortemente interdisciplinar, que cobre desde a saúde pública com forte ênfase em doenças infecciosas e imunologia (notadamente HTLV-1 e doenças tropicais), até avanços em modelagem computacional, inovação tecnológica, empreendedorismo e desenvolvimento sustentável. A vinculação institucional conferida pela Fiocruz, UFBA, UEFS e outros centros distingue a atenção à realidade regional e à integração entre pesquisa básica, aplicada e inovação social.\n\nOs frequentes desenvolvimentos de softwares, patentes e tecnologias educacionais também ressaltam uma preocupação com o impacto social e o potencial transformador das pesquisas para a comunidade e para políticas públicas, sobretudo nos domeínios da saúde, educação e sustentabilidade ambiental [Data: Reports (46, 123, 125, 115, 28, +more)].\n\n---\n\nSe desejar, posso fornecer detalhes específicos por área de pesquisa ou ajudar a identificar os principais pesquisadores e projetos associados a cada tema.",
+  "cobertura": 0.75,
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 4,
+   "completude": 4,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q14",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais temas de pesquisa (palavras-chave) aparecem com mais frequência nas produções do grupo?",
+  "metodo": "Local",
+  "resposta": "Os temas de pesquisa que aparecem com maior frequência nas produções do grupo estão relacionados principalmente à área da saúde, especialmente nas subáreas de Infectologia, Clínica Médica e Ginecologia. Destacam-se as palavras-chave associadas ao estudo do vírus HTLV-1 e suas repercussões na população feminina, como a disfunção sexual, a secura vaginal e o ambiente cérvico-vaginal. Essa ênfase evidencia um foco importante em pesquisas voltadas para doenças infecciosas e parasitárias, principalmente no contexto da saúde da mulher.\n\nAlém do HTLV-1, outras palavras-chave recorrentes incluem HIV-1, DST (Doenças Sexualmente Transmissíveis), neoplasia intraepitelial cervical, e outros aspectos relacionados à saúde ginecológica e imunológica das mulheres. Há também trabalhos que tratam de resposta imune, carga viral e biomarcadores, indicando uma abordagem multidisciplinar que vai desde a epidemiologia até aspectos clínicos e moleculares dessas infecções.\n\nNo âmbito mais amplo da saúde, aparecem ainda temas como candidíase e vaginose, ligados à flora vaginal e à resistência a tratamentos, além de estudos que envolvem práticas integrativas e complementares para tratamento de hipertensão arterial sistêmica. Os projetos também abordam a epidemiologia e o impacto social dessas doenças, como visto em palestras, artigos e entrevistas mediadas por pesquisadores do grupo.\n\nPor fim, embora com menor frequência, há menções a áreas como pesquisa aplicada, inovação, mercado internacional e divulgação científica, refletindo o interesse do grupo em conectar a produção científica com a aplicação prática e a difusão do conhecimento.\n\nEsse conjunto de palavras-chave evidencia um grupo com forte atuação na pesquisa aplicada em ciências da saúde, com ênfase em doenças infecciosas na população feminina e atenção à interface entre ciência, inovação e saúde pública [Data: Entities (5976, 6322, 3036); Relationships (13089, 15261, 15393, 14812, 14813)].",
+  "cobertura": 0.42,
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 3,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q14",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais temas de pesquisa (palavras-chave) aparecem com mais frequência nas produções do grupo?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "Com base nas produções acadêmicas e científicas do grupo, há diversos temas de pesquisa recorrentes destacados pelas palavras-chave apresentadas nos registros.\n\n### Temas Frequentes\n\n1. **Inovação**  \n   A palavra-chave \"Inovação\" aparece repetidamente em diversos artigos e produções, relacionada a estudos sobre novos modelos educacionais, incubadoras de negócios, impressões 3D, e estratégias para o desenvolvimento regional. Essa ênfase indica um foco no desenvolvimento de tecnologias, métodos e práticas inovadoras ligadas à educação, ciência e empreendedorismo [Data: Sources (115, 207, 214, 217, +more)].\n\n2. **Dengue e Arboviroses**  \n   O estudo da dengue é outro tema bastante presente, incluindo modelagem computacional da disseminação da doença, correlações epidemiológicas e análises espaciais-temporais, além da relação entre economia e propagação da dengue. Palavras como \"Dengue\", \"Arbovirose\", \"Epidemiologia\", \"Correlação\" são frequentemente usadas, mostrando um interesse consolidado em saúde pública e análise quantitativa dessas doenças [Data: Sources (207, 208, 214, 341)].\n\n3. **Pesquisa Aplicada e Ciência da Computação**  \n   Termos como \"Pesquisa Aplicada\", \"Modelagem Computacional\", \"Ciência da Computação\" e \"Ontologia\" refletem um compromisso do grupo com aplicações práticas da ciência da computação em diversas áreas, desde análise textual até desenvolvimento tecnológico. Isso também é evidenciado em produções relacionadas à busca semântica e análise cognitiva [Data: Sources (115, 207, 256)].\n\n4. **Participação Jovem e Formação Política**  \n   O tema das “fake news” e a participação sociopolítica juvenil também apareceram em múltiplas pesquisas, evidenciando um foco nas dinâmicas sociais atuais, formação política e comunicação digital. Isso é reforçado por estudos sobre percepção juvenil, comunicação e movimentos sociais [Data: Sources (31, 217)].\n\n5. **Tecnologias Educacionais e Impressão 3D**  \n   Outro tema importante no grupo é a aplicação de tecnologias educacionais e impressões 3D, especialmente com foco no ensino de ciências e experiências durante a pandemia da COVID-19. Isso inclui também produção de material didático para surdos e o impacto da cultura maker e robótica educacional [Data: Sources (31, 207, 214, 217)].\n\n### Considerações Finais\n\nAs palavras-chave mais frequentes nos registros indicam um grupo multidisciplinar que atua principalmente em inovação tecnológica, saúde pública (especialmente dengue), ciência da computação aplicada, educação e participação social. Essa diversidade reflete um compromisso com produção científica voltada tanto para o desenvolvimento tecnológico quanto para questões sociais contemporâneas.\n\nEsses temas são documentados em diferentes tipos de produções, incluindo artigos completos, capítulos de livros, conferências e software, apontando para uma ampla atuação acadêmica e científica do grupo [Data: Sources (31, 115, 207, 214, 217, +more)].",
+  "cobertura": 0.42,
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 3,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q15",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais pares de pesquisadores do grupo mais colaboram entre si em produções?",
+  "metodo": "Global",
+  "resposta": "# Principais pares de pesquisadores com maior colaboração em produções científicas e acadêmicas\n\nNo conjunto de análises dos diversos grupos da rede acadêmica e científica na Bahia, observa-se que determinados pares de pesquisadores se destacam por sua colaboração intensa e frequente em produções científicas, orientações acadêmicas, desenvolvimento tecnológico e projetos interdisciplinares. Abaixo estão os pares mais evidenciados como núcleos centrais de colaboração em suas áreas.\n\n---\n\n## 1. Hugo Saba Pereira Cardoso e Eduardo Manuel de Freitas Jorge\n\nEste par é reconhecido como um dos mais colaborativos dentro do contexto da Engenharia de Software, Ciência da Computação, inovação tecnológica e robótica educacional na Bahia. Eles trabalham conjuntamente em artigos científicos, desenvolvimento de softwares patenteados (como o EFLOW e o \"Robô Ardu\"), orientação acadêmica, bancas examinadoras e projetos de iniciação científica. Esse vínculo resulta em um núcleo forte que atua fortemente em inovação tecnológica, empreendedorismo social e educação tecnológica, incluindo a participação em eventos científicos e desenvolvimento de produtos tecnológicos inovadores [Data: Reports (1, 77, 92, 123, +more)].\n\nAlém disso, ambos têm parceria consolidada com outros pesquisadores, formando um núcleo interdisciplinar de colaboração ampliada, incluindo com Aloisio Santos Nascimento Filho e Filipe Cardoso Brito, reforçando a diversidade e intensidade das suas relações acadêmicas e técnicas [Data: Reports (88, 188, 194)].\n\n---\n\n## 2. José Garcia Vivas Miranda e seus colaboradores centrais\n\nJosé Garcia Vivas Miranda se destaca como o nodo principal em várias redes de pesquisa, especialmente nas áreas de modelagem matemática, epidemiologia, física aplicada, biomotricidade e neurociências. Ele mantém colaborações fortes e multidisciplinares, entre elas com:\n\n- Alex Novaes de Santana, Suani Tavares Rubim de Pinho e Maurício Lima Barreto, formando um grupo ativo em modelagem matemática e epidemiologia molecular voltada à saúde pública [Data: Reports (170)].\n- Ana Paula Quixadá, Paolo Bonato e Denise G. de Castro para trabalhos na área da biomecânica do movimento humano e aprendizagem motora [Data: Reports (285)].\n- Roberto Fernandes Silva Andrade e Thiago Albuquerque de Assis no campo da física da matéria condensada e análise fractal [Data: Reports (174)].\n- Raphael Silva do Rosário na interface de neurofísica e desenvolvimento de softwares especializados para análise de sinais cerebrais [Data: Reports (167)].\n- Marcus Fernandes da Silva em modelos de dinâmica cambial e análise quantitativa de séries econômicas complexas [Data: Reports (164)].\n\nEste pesquisador atua também como orientador prolífico em diversas teses, qualificações e bancas examinadoras, posicionando-se como um elo fundamental para a produção acadêmica da UFBA e outras instituições regionais e internacionais [Data: Reports (6, 31, 160, 175)].\n\n---\n\n## 3. Maria Fernanda Rios Grassi e colaboradores focados em HTLV-1 e doenças infecciosas\n\nMaria Fernanda Rios Grassi lidera um núcleo de colaboração muito forte e central na Rede Acadêmica dedicada ao estudo do HTLV-1, coinfecções e imunologia, sobretudo na Bahia. Seus pares com maior colaboração incluem:\n\n- Juarez Pereira Dias, com estudos sobre coinfecções envolvendo tuberculose e HTLV-1 [Data: Reports (50)].\n- Bernardo Galvão-Castro, em projetos epidemiológicos e clínicos focados em saúde pública e transmissão do HTLV-1 [Data: Reports (53, 48)].\n- Rita Elizabeth Moreira Mascarenhas, com colaboração em orientações acadêmicas e produção científica sobre resposta imune e epidemiologia [Data: Reports (57, 48)].\n- Roberto José da Silva Badaró, em pesquisas abrangendo coinfecções por HIV, Leishmania, vírus Zika e SARS-CoV-2 [Data: Reports (66)].\n- Claudilson Bastos, coordenando conjuntamente projetos voltados para a doença de Chagas e imunologia associada [Data: Reports (14, 213)].\n\nA colaboração desse núcleo não se restringe somente à coautoria de artigos científicos, mas se estende à orientação de pós-graduação, participação em bancas, premiações institucionais e intercâmbio com instituições emblemáticas como Fiocruz e a Escola Bahiana de Medicina e Saúde Pública [Data: Reports (23, 31, 32, 35, 43, 49, 55)].\n\n---\n\n## 4. Aloisio Santos Nascimento Filho e colaboradores em inovação tecnológica e modelagem computacional\n\nAloisio Santos Nascimento Filho figura como um importante colaborador em redes relacionadas a modelagem computacional, inovação tecnológica, saúde pública e incubadoras de empresas na Bahia. Seus pares de colaboração mais frequentes são:\n\n- Hugo Saba Pereira Cardoso, sendo eles coautores em várias publicações e desenvolvedores de softwares inovadores, como sistemas de apoio a decisões fotovoltaicas e gerenciamento de dados de HTLV (SGHTLV) [Data: Reports (10, 187, 192, 193, 195)].\n- Samuel Carvalho de Azevedo Marques, em projetos relacionados a incubadoras de empresas e sustentabilidade [Data: Reports (196)].\n- Márcio Luis Valença Araújo, com foco em epidemiologia da dengue e desenvolvimento de softwares e patentes [Data: Reports (182)].\n- Carlos César Ribeiro Santos, atuando conjuntamente em temas ligados à Indústria 4.0 e logística inteligente [Data: Reports (191)].\n\nEssa rede configura um arranjo relevante para a integração da pesquisa acadêmica com a inovação e aplicação tecnológica em saúde pública e energia renovável, o que evidencia uma colaboração multidisciplinar sólida e com impacto social e econômico [Data: Reports (185, 190)].\n\n---\n\n## 5. Pares na área de empreendedorismo e inovação na Universidade Estadual de Feira de Santana (UEFS) e UNEB\n\nNo campo do empreendedorismo e inovação na Bahia, destaca-se a colaboração de Mayara Maria de Jesus Almeida com parceiros institucionais e governamentais, em especial:\n\n- Enio Antunes Rezende, Andréa Lobo Miranda e Vinicius Martins Ferreira, na coordenação e desenvolvimento do projeto \"Difusão do Empreendedorismo\" [Data: Reports (142)].\n- Rogério Hermida Quintella, Mauro Catharino Vieira da Luz e Jair Sampaio Soares Júnior, em pesquisas sobre relações contratuais universidade-empresa [Data: Reports (128)].\n- Washington de Jesus Santanna da Franca Rocha e Eneida Soanne Matos Campos de Oliveira, na articulação de projetos e publicações relacionadas à inovação tecnológica e políticas públicas acadêmicas [Data: Reports (134)].\n- Mozar José de Brito, na Rede Acadêmica de Estudos Sobre Relações de Gênero, Trabalho e Cidadania [Data: Reports (133)].\n\nEssa rede apresenta parcerias que se manifestam em múltiplas publicações acadêmicas, livros, eventos científicos e vinculações com órgãos governamentais como a Secretaria de Ciência, Tecnologia e Inovação da Bahia, fortalecendo a inovação e empreendedorismo regional [Data: Reports (3, 8, 128, 134, +more)].\n\n---\n\n## Considerações Finais\n\nEm síntese, os pares de pesquisadores mais colaborativos nos grupos analizados são:\n\n- **Hugo Saba Pereira Cardoso e Eduardo Manuel de Freitas Jorge**: liderança em tecnologia, robótica educacional e inovação.\n- **José Garcia Vivas Miranda e diversos colaboradores**: destaque em modelagem matemática, física e epidemiologia.\n- **Maria Fernanda Rios Grassi e seus diversos pares no estudo do HTLV-1**: centro de pesquisa em imunologia e doenças infecciosas.\n- **Aloisio Santos Nascimento Filho e seus colaborados em inovação e saúde pública**: proeminência em modelagem computacional e desenvolvimento tecnológico.\n- **Mayara Maria de Jesus Almeida e parceiros na área de empreendedorismo e inovação**: destaque em políticas, inovação e relações universidade-empresa.\n\nEsses grupos formam o núcleo estrutural das comunidades acadêmicas e científicas envolvidas, potencializando a produção de conhecimento integrado e multidisciplinar na Bahia e no Brasil, com contribuições relevantes tanto para a academia quanto para a sociedade, por meio da inovação tecnológica, saúde pública e empreendedorismo [Data: Reports (1, 3, 6, 14, 23, 31, 35, 77, 88, 128, 142, 170, 187, 192, 285, +more)].\n\n---\n\nSe desejar informações mais detalhadas sobre algum desses pares ou grupos específicos, posso fornecer descrições adicionais.",
+  "cobertura": 1.0,
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 3,
+   "completude": 4,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q15",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais pares de pesquisadores do grupo mais colaboram entre si em produções?",
+  "metodo": "Local",
+  "resposta": "No grupo em questão, alguns pares de pesquisadores se destacam por sua colaboração frequente em produções científicas, especialmente nas áreas de física aplicada, análise econômica, modelagem computacional e biomedicina.\n\n### Principais pares de colaboração\n\n- **Aloisio Santos Nascimento Filho e Sergio Pitombo**: Esses dois pesquisadores são coautores em diversos artigos científicos, com publicações relevantes que envolvem análise de mercados econômicos, análise auto-afim de fenômenos físicos e aplicação de métodos estatísticos em dados econômicos e ambientais. Além de Pitombo, Aloisio também colabora com outros pesquisadores como Eder J. A. L. Pereira, Paulo Ferreira e Marcelo A. Moret, formando um grupo bastante produtivo em temas multidisciplinares que cruzam física e economia.\n\n- **Aloisio Santos Nascimento Filho e Hernane B. B. Pereira**: Hernane também é um colaborador frequente de Aloisio, participando de artigos científicos nas áreas de física e economia com trabalhos que exploram modelagens complexas e análise de variabilidade de preços no mercado brasileiro.\n\n- **Aloisio Santos Nascimento Filho, Eder J. A. L. Pereira e Paulo Ferreira**: Estes três pesquisadores atuam juntos em artigos que abordam a interseção entre física aplicada e economia. Paulo Ferreira, além da colaboração com Aloisio e Eder, tem relevância em estudos de planejamento urbano sustentável e energias renováveis, ligando também inovação tecnológica ao grupo.\n\n- **Raimundo Coutinho e Maria Fernanda Rios Grassi**: Na área de biomedicina e microbiologia, há uma forte colaboração entre Raimundo Coutinho — que coordena projetos com vários subprojetos acadêmicos — e Maria Fernanda Rios Grassi, que desenvolve pesquisas relacionadas a infecções por HTLV-1, tuberculose e outras doenças infecciosas. Joana Barreto Bittencourt também é uma pesquisadora que integra esse grupo de pesquisa, vinculada à coordenação de Raimundo.\n\n- **Hernane Borges de Barros Pereira e Eduardo Manuel de Freitas Jorge**: Embora com atuações em áreas distintas, esses pesquisadores colaboram em programas de inovação tecnológica, modelagem computacional e desenvolvimento de ferramentas digitais, incluindo softwares patenteados. Ambos participam ativamente na organização de eventos científicos e em projetos multidisciplinares ligados a ciência, tecnologia e inovação.\n\n### Considerações gerais\n\nO grupo demonstra forte interdisciplinaridade, reunindo pesquisadores que navegam entre a ciência exata e a biomedicina, com colaborações que abrangem desde análises complexas em física e economia até pesquisas aplicadas em saúde pública, microbiologia e inovação tecnológica. Os vínculos entre Aloisio Santos Nascimento Filho, Sergio Pitombo, Hernane B. B. Pereira, Eder J. A. L. Pereira e Paulo Ferreira formam um núcleo produtivo notável em análise econômica e física aplicada. Já Raimundo Coutinho e Maria Fernanda Rios Grassi lideram colaborações na área biomédica, especialmente relacionadas a doenças infecciosas.\n\nEssa dinâmica colaborativa fortalece as produções científicas do grupo, promovendo avanços em áreas diversificadas e fomentando a formação acadêmica de novos pesquisadores.\n\nEsta análise está apoiada nos dados sobre coautorias e orientações de projetos apresentados nas entidades e fontes disponíveis [Data: Entities (430, 431, 432, 443, 442, 1211, 6369, 1348, 1869, 660, 98); Relationships (859)] e nas publicações científicas associadas a esses pesquisadores.",
+  "cobertura": 0.2,
+  "nota": {
+   "relevancia": 3,
+   "acuracia": 2,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q15",
+  "classe": "Sobre o grupo",
+  "pergunta": "Quais pares de pesquisadores do grupo mais colaboram entre si em produções?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "# Principais Colaborações entre Pesquisadores do Grupo\n\nAnalisando os dados fornecidos, observamos que o grupo em questão possui uma rede colaborativa ativa, especialmente envolvendo os seguintes pesquisadores:\n\n- Eduardo Manuel de Freitas Jorge  \n- Hugo Saba Pereira Cardoso  \n- José Garcia Vivas Miranda  \n\n## Parcerias Frequentes em Projetos\n\n### Eduardo Manuel de Freitas Jorge e Hugo Saba Pereira Cardoso\n\nEsses dois pesquisadores aparecem como colaboradores em diversos projetos. Por exemplo, ambos participaram do projeto de pesquisa **\"Empreendedorismo- Conectando Pessoas para Negócios em Dispositivos Móveis\"**, onde Eduardo Jorge é o responsável e Hugo Saba também integra a equipe. Além disso, eles trabalham juntos em projetos sobre inovação e tecnologias móveis, como o \"Club Mobile\" e o \"MandacaruLab UNEB de Inovação\" [Data: Sources (77, 80, 183)].\n\n### Eduardo Manuel de Freitas Jorge e José Garcia Vivas Miranda\n\nAmbos colaboraram em projetos relevantes na área de epidemiologia e modelagem computacional, como no projeto **\"Modelagem Computacional com marcadores para a atividade econômica a partir dos conjuntos de correlações de casos em municípios\"**, onde Hugo Saba é responsável, mas José Garcia Vivas Miranda e Eduardo Jorge participam como integrantes. Além disso, José Garcia Vivas Miranda e Eduardo Jorge colaboram desde projetos anteriores relacionados a virtualização 2D/3D e pesquisa epidemiológica [Data: Sources (77, 183, 301, 302)].\n\n### Hugo Saba Pereira Cardoso e José Garcia Vivas Miranda\n\nEsses dois também colaboram frequentemente em projetos científicos, especialmente relacionados à saúde e epidemiologia. Um exemplo é o projeto **\"VIRTUALIZAÇÃO 2D/3D DO MUSEU DE ZOOLOGIA DA UNEB\"**, que contou com a participação do Hugo Saba como responsável e de José Garcia Vivas Miranda como coautor. Eles também colaboram em pesquisas em saúde pública relacionadas à tuberculose e dengue [Data: Sources (183, 301, 302)].\n\n## Comentários Gerais\n\nA colaboração mais intensa parece ocorrer entre esse trio, principalmente envolvendo pesquisas interdisciplinares que conectam tecnologia da informação, inovação em saúde, e modelagem computacional aplicada à saúde pública. A troca constante entre eles e sua participação conjunta em múltiplos projetos indica uma parceria consolidada no grupo.\n\nEste grau de colaboração está evidenciado pela repetida presença conjunta dos nomes desses pesquisadores tanto na liderança quanto na execução de projetos e em produções científicas [Data: Sources (77, 80, 183, 301, 302)].\n\n# Conclusão\n\nO grupo apresenta um forte núcleo colaborativo formado por Eduardo Manuel de Freitas Jorge, Hugo Saba Pereira Cardoso e José Garcia Vivas Miranda, que frequentemente participam juntos em projetos e produções científicas, formando os pares de pesquisadores com maior colaboração dentro do grupo [Data: Sources (77, 80, 183, 301, 302)].",
+  "cobertura": 0.4,
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 3,
+   "completude": 3,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q16",
+  "classe": "Análise aberta",
+  "pergunta": "Que novas parcerias entre pesquisadores do grupo seriam promissoras, e por quê?",
+  "metodo": "Global",
+  "resposta": "# Parcerias Promissoras entre Pesquisadores: Uma Visão Integrada\n\nDiversas oportunidades de parcerias entre pesquisadores dos grupos analisados apresentam potencial para fortalecer a produção científica, expandir a inovação tecnológica e ampliar o impacto social e clínico das pesquisas. A seguir, destacam-se as colaborações que poderão trazer avanços significativos em áreas como imunologia, modelagem computacional, saúde pública, neurociências, inovação tecnológica e educação.\n\n## Parcerias no Campo do HTLV-1 e Doenças Infecciosas\n\nUma das colaborações mais promissoras é aquela que une os grupos especializados no estudo do HTLV-1, envolvendo pesquisadores da Rede de Pesquisa em HTLV-1 e Imunomodulação, Escola Bahiana de Medicina e Saúde Pública (EBMSP) e Fundação Oswaldo Cruz (Fiocruz). Essa união combina o conhecimento avançado em imunologia e terapias com a expertise clínica no tratamento da paraparesia espástica tropical, favorecendo o desenvolvimento de intervenções mais eficazes e formação de recursos humanos qualificados [Data: Reports (43, 64)]. \n\nAlém disso, a parceria entre a Rede de Pesquisa em Doenças Infecciosas e Imunologia com Ênfase em HTLV-1 e Covid-19 e a Rede de Pesquisa em Diagnóstico de HTLV-1 e Tuberculose pode fortalecer o diagnóstico e tratamento de coinfecções virais e bacterianas, o que é crucial para melhorar estratégias terapêuticas integradas em saúde pública [Data: Reports (47, 257)].\n\nOutro exemplo importante é a colaboração planejada entre a Rede Acadêmica de Pesquisa sobre HTLV-1, Tuberculose e Coinfecções na Bahia e o grupo dedicado ao estudo da infecção por HTLV-1 e sua suscetibilidade ao HPV em mulheres de Salvador. Isso ampliará o entendimento das interações imunológicas e epidemiológicas dessas coinfecções, fundamentais para a elaboração de políticas públicas de saúde direcionadas à população local [Data: Reports (50, 32)].\n\nParcerias que envolvam a Rede de Pesquisa sobre HTLV na Bahia e grupos focados em aspectos neurovirológicos e comprometimento cognitivo relacionados ao HTLV-1 também são promissoras, pois poderão integrar dados epidemiológicos, clínicos e neurológicos, proporcionando uma abordagem translacional mais completa para o diagnóstico e tratamento [Data: Reports (53, 255)].\n\nAlém disso, a integração das redes focadas na prevenção da transmissão vertical do HTLV-1 com grupos de epidemiologia e políticas públicas poderá fomentar o desenvolvimento de programas preventivos mais eficazes [Data: Reports (42, 251)].\n\n## Colaborações em Modelagem Computacional, Epidemiologia e Saúde Pública\n\nA modelagem matemática e computacional aplicada à saúde surge como um eixo central para novas parcerias. Destacam-se a colaboração entre o grupo de modelagem matemática e epidemiologia da Bahia, coordenado por José Garcia Vivas Miranda, com grupos que atuam em tecnologias audiológicas e biomotricidade digital, visando inovações em diagnóstico e monitoramento clínico, incluindo doenças neurodegenerativas e os impactos da COVID-19 nos padrões motores [Data: Reports (170, 249), (161, 165)].\n\nTambém a união do grupo de modelagem computacional para saúde pública, incluindo a expertise em doenças como dengue e COVID-19, com a comunidade tecnológica do SENAI CIMATEC, poderá impulsionar o desenvolvimento de softwares avançados para vigilância epidemiológica e gestão de saúde pública [Data: Reports (124, 109), (187, 244)].\n\nOutra parceria relevante envolve a integração entre pesquisadores em modelagem de redes complexas e imunologia celular, sendo essa conexão fundamental para aprimorar a compreensão dos mecanismos imunológicos e dinâmicas populacionais das infecções virais, o que poderá favorecer a criação de estratégias inovadoras de monitoramento e tratamento [Data: Reports (228, 37)].\n\nParcerias entre redes acadêmicas que trabalham com modelagem computacional e grupos especializados em análise espacial e geoinformática também são destacadas, sobretudo na investigação da dinâmica espacial de infecções por HTLV-1 e outras coinfecções. Essa colaboração poderá aprimorar as estratégias de vigilância e intervenção em saúde pública, com impactos regionais e nacionais [Data: Reports (0, 29)].\n\n## Integração entre Saúde e Inovação Tecnológica\n\nA convergência entre grupos com foco em inovação tecnológica, inteligência artificial, educação e saúde pública também oferece oportunidades significativas. Por exemplo, pesquisadores que atuam com inteligência artificial aplicada à educação e robótica educacional podem colaborar com especialistas em desenvolvimento tecnológico para criar softwares educativos, ambientes virtuais de aprendizagem e dispositivos assistivos, ampliando o impacto social da tecnologia na educação e saúde [Data: Reports (2, 114), (3, 273)].\n\nOutra parceria promissora apresenta-se entre pesquisadores dedicados à inovação em saúde pública, gestão da inovação tecnológica e sustentabilidade, incluindo a aplicação de machine learning em manutenção preditiva e políticas públicas ambientais. Essa integração poderá gerar soluções tecnológicas com foco social e ambiental, governadoras para o futuro sustentável da região [Data: Reports (74, 196)].\n\nAlém disso, a colaboração entre equipes que atuam em saúde pública, modelagem computacional e inovação tecnológica poderá desenvolver plataformas para monitoramento energético e saúde, associando sustentabilidade a tecnologias inteligentes aplicadas à saúde pública [Data: Reports (10, 13), (22)].\n\n## Pesquisa Multidisciplinar e Educação\n\nNo campo da educação, há forte potencial para parcerias entre redes acadêmicas focadas em tecnologias digitais, modelagem conceitual e ambiente virtual de ensino, fortalecendo a virtualização e inclusão digital em contextos educacionais. A articulação entre modelagem computacional, ontologias, tecnologias interativas e robótica educacional pode gerar ambientes educacionais mais personalizados e acessíveis [Data: Reports (107, 84), (21), (22)].\n\nAdicionalmente, a integração entre grupos de pesquisa em empreendedorismo, gestão da inovação e inteligência artificial pode fortalecer o desenvolvimento de soluções inovadoras que beneficiem o ensino, a formação profissional e o desenvolvimento econômico regional [Data: Reports (3, 273), (142, 268)].\n\n## Considerações Finais\n\nAs parcerias entre esses diversos grupos de pesquisa apresentam grande potencial para fortalecer a ciência, tecnologia e inovação, ampliando o impacto social, clínico e ambiental das suas atividades. A combinação de expertises em imunologia, epidemiologia, modelagem matemática, inteligência artificial e inovação tecnológica permitirá avanços robustos tanto no entendimento dos mecanismos biológicos quanto na criação de soluções práticas para diagnóstico, tratamento, prevenção e educação.\n\nPor essas razões, estimular a interação interdisciplinar entre essas comunidades deve ser uma prioridade para consolidar redes fortes e produtivas, capazes de enfrentar desafios complexos em saúde pública, neurociência, inovação e sustentabilidade no Brasil [Data: Reports (43, 64, 47, 257, 50, 32, 170, 249, 161, 165, 53, 255, 42, 251, 228, 37, 2, 114, 74, 196, 10, 13)].\n\n---\n\nSe desejar, posso fornecer detalhes sobre parcerias específicas em outras áreas ou grupos de pesquisa.",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q16",
+  "classe": "Análise aberta",
+  "pergunta": "Que novas parcerias entre pesquisadores do grupo seriam promissoras, e por quê?",
+  "metodo": "Local",
+  "resposta": "# Parcerias Promissoras entre Pesquisadores do Grupo\n\nAo analisar os dados disponíveis sobre os pesquisadores e projetos vinculados ao grupo, podemos identificar algumas parcerias que se destacam como promissoras, especialmente por combinarem competências complementares, áreas de interesse comuns e potencial para gerar inovações relevantes na saúde pública e na biotecnologia.\n\n## 1. Parceria entre Eduardo Manuel de Freitas Jorge e Pesquisadores da Fiocruz em Projetos Multidisciplinares\n\nEduardo Manuel de Freitas Jorge atua em diversos projetos relacionados à inovação tecnológica, como o \"Mapeamento de grupos de pesquisas e pesquisas realizadas com potencial inovador na UNEB\", além de ter participações confirmadas em projetos vinculados ao Centro de Pesquisa Gonçalo Muniz da Fiocruz. Sua atuação no campo da inovação aplicada e seu envolvimento com grupos de pesquisa diversos sugerem que ele pode desempenhar um papel catalisador para aproximar tecnologias inovadoras e pesquisas biomédicas.\n\nA colaboração entre Eduardo e pesquisadores da Fiocruz, como Maria Fernanda Rios Grassi — que possui vasta experiência em imunologia, virologia e doenças infecciosas, além de atuar em projetos de relevância nacional sobre HTLV-1, SARS-CoV-2 e outras coinfecções — poderia resultar em desenvolvimentos tecnológicos com aplicação direta na saúde pública. Essa integração permitiria não apenas avançar nos estudos clínicos e laboratoriais, mas também potencializar a transferência tecnológica e a inovação aplicada ao tratamento e diagnóstico de doenças infecciosas.\n\n## 2. Conexão entre o Instituto Nacional de Ciências e Tecnologia em NeuroImunoModulação (INCT-NIM) e Pesquisadores de Biotecnologia e Neuroimunologia\n\nO INCT-NIM, coordenado por Wilson Savino e com a participação de Maria Fernanda Rios Grassi, Bernardo Galvão Castro e Andreza Fabro de Bem, concentra esforços em neuroimunomodulação, uma área que conecta o sistema nervoso com o sistema imune, com implicações relevantes para doenças infecciosas e crônicas. Considerando que Maria Fernanda também coordena projetos que avaliam fatores virais e do hospedeiro no contexto da infecção por HTLV-1, há uma sinergia evidente para aprofundar investigações que esclareçam mecanismos imunológicos complexos e desenvolvam intervenções inovadoras.\n\nA parceria entre os integrantes do INCT-NIM e pesquisadores com foco em inovação aplicada, como Eduardo Manuel de Freitas Jorge, pode acelerar o desenvolvimento de tecnologias de intervenção, redução de cargas virais e tratamentos que modulam respostas imunes, criando um ambiente fértil para projetos translacionais.\n\n## 3. Colaboração Entre Grupos de Pesquisa em Inovação da UNEB e Pesquisadores da Fiocruz\n\nO projeto \"Mapeamento de grupos de pesquisas e pesquisas realizadas com potencial inovador na UNEB\", liderado por Mayara Maria de Jesus Almeida e com participação de Eduardo Manuel de Freitas Jorge, tem como foco a identificação e dinamização da inovação dentro da universidade, incluindo proteção à propriedade intelectual e transferência de tecnologia.\n\nEssa iniciativa alinha-se bem com a atuação da Fundação Oswaldo Cruz, que apoia pesquisa e inovação em saúde pública. Uma colaboração estruturada entre UNEB e Fiocruz facilitaria o intercâmbio de conhecimento, formação de pesquisadores, e desenvolvimento de produtos e processos inovadores, especialmente na área biomédica e biotecnológica, além de ampliar as redes de apoio para startups, transferência tecnológica e parcerias com o setor produtivo.\n\n## Considerações Finais\n\nAs parcerias entre pesquisadores com expertise em diferentes áreas — como imunologia, virologia, neuroimunologia, biotecnologia e inovação tecnológica —, integrando instituições de pesquisa reconhecidas, apresentam grande potencial para o avanço científico e tecnológico na saúde. A Fundação Oswaldo Cruz, a Universidade do Estado da Bahia e outras instituições vinculadas atuam como núcleos estratégicos que podem fomentar colaborações interdisciplinares, unir esforços em projetos clínicos, laboratoriais e aplicados, além de viabilizar a transferência de conhecimento para a sociedade.\n\nDessa forma, fortalecer conexões entre pesquisadores como Maria Fernanda Rios Grassi, Wilson Savino, Bernardo Galvão Castro, Andreza Fabro de Bem, Eduardo Manuel de Freitas Jorge e Mayara Maria de Jesus Almeida poderá ampliar significativamente o impacto científico e social dos trabalhos desenvolvidos, respondendo a desafios de saúde pública com soluções inovadoras e sustentáveis [Data: Entities (1362, 5687, 8019, 5690, 5671, 17351, 12572, 12573, 12574, 12576)].",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q16",
+  "classe": "Análise aberta",
+  "pergunta": "Que novas parcerias entre pesquisadores do grupo seriam promissoras, e por quê?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "# Análise de Novas Parcerias Promissoras entre Pesquisadores do Grupo\n\nCom base nos projetos e áreas de atuação descritos nos currículos e pesquisas de Hugo Saba Pereira Cardoso, José Garcia Vivas Miranda e Maria Fernanda Rios Grassi, algumas parcerias entre estes pesquisadores mostrariam grande potencial para avanços científicos significativos, principalmente na interface entre biologia molecular, imunologia e neurociência aplicada à saúde pública.\n\n## 1. Parceria entre Hugo Saba Pereira Cardoso e Maria Fernanda Rios Grassi\n\nHugo Saba Pereira Cardoso está liderando a \"REDE BAIANA DE BIOPROSPECÇÃO E DESENVOLVIMENTO DE FÁRMACOS BIOPROFAR-BAHIA\", que tem como objetivo integrar conhecimentos para desenvolvimento de fármacos oriundos de produtos naturais para enfermidades de impacto social, com foco na população negra da Bahia [Data: Sources (192)]. \n\nPor sua vez, Maria Fernanda Rios Grassi desenvolve pesquisas relacionadas a doenças infecciosas e parasitárias, principalmente em vírus como HTLV-1, HIV, e doenças negligenciadas como leishmaniose e doença de Chagas, com forte enfoque na imunologia e desenvolvimento de terapias e vacinas [Data: Sources (389, 392, 395, 396)].\n\n**Oportunidade de parceria:** A experiência de Hugo Cardoso no desenvolvimento de fármacos naturais pode complementar as pesquisas de Grassi na busca por terapias inovadoras para doenças negligenciadas, ampliando o desenvolvimento de tratamentos potencialmente mais eficazes e acessíveis, além de fortalecer a bioprospecção local e a inovação em saúde pública. Esse intercâmbio poderia acelerar a triagem e produção de fármacos direcionados às doenças estudadas por Grassi.  \n\n## 2. Parceria entre José Garcia Vivas Miranda e Hugo Saba Pereira Cardoso\n\nJosé Garcia Vivas Miranda atua realizando estudos em epidemiologia e modelagem matemática de doenças infecciosas e distúrbios neurológicos, com foco, entre outros, em tuberculose, dengue e Parkinson, além de pesquisa sobre redes cerebrais dinâmicas para carga cognitiva e dor [Data: Sources (302, 306)]. \n\nJá Hugo Saba Pereira Cardoso coordena pesquisa aplicada ao desenvolvimento de fármacos focados em agravos à saúde da população, incluindo ensaios pré-clínicos e clínicos [Data: Sources (192)].\n\n**Oportunidade de parceria:** A expertise de José Miranda em modelagem e caracterização de doenças e redes neurais dinâmicas pode ser integrada ao trabalho de desenvolvimento de fármacos de Hugo Cardoso, especialmente para doenças com impacto neurológico. Essa colaboração permitiria combinar métodos quantitativos avançados para a avaliação da eficácia dos compostos bioativos e seu impacto em desordens cognitivas e motoras, como a doença de Parkinson. \n\n## 3. Entrosamento entre José Garcia Vivas Miranda e Maria Fernanda Rios Grassi\n\nMiranda trabalha com análise espacial e epidemiológica de doenças infecciosas, enquanto Grassi se dedica a estudos imunológicos e desenvolvimento de ferramentas terapêuticas para vírus e coinfecções importantes para saúde pública [Data: Sources (302, 306, 389, 392, 395)].\n\n**Oportunidade de parceria:** A junção do conhecimento epidemiológico e espacial de Miranda com a especialização em imunopatogênese e terapias de Grassi pode gerar indicadores mais precisos para controle e monitoramento de doenças infecciosas, além de auxiliar na formulação de estratégias integradas que considerem tanto o perfil imunológico dos pacientes quanto a dinâmica da transmissão nas comunidades.  \n\n# Considerações Finais\n\nA complementação das áreas de competência entre esses pesquisadores abre caminho para uma rede multidisciplinar capaz de gerar impactos relevantes no desenvolvimento de fármacos, no entendimento dos mecanismos imunológicos e neurológicos de doenças, e na elaboração de estratégias eficazes para o enfrentamento de agravos à saúde pública. Alinhar a bioprospecção, imunologia aplicada e modelagem matemática de sistemas biológicos poderia resultar em soluções inovadoras e adaptadas à realidade regional da Bahia, principalmente para populações vulneráveis.\n\nEssas novas parcerias seriam promissoras por permitirem a integração de abordagens que vão da descoberta e desenvolvimento tecnológico até a aplicação clínica e epidemiológica, ampliando o alcance e relevância dos projetos do grupo [Data: Sources (192, 302, 306, 389, 392, 395, 396)].",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q17",
+  "classe": "Análise aberta",
+  "pergunta": "Como o perfil de produção do grupo evoluiu ao longo do tempo?",
+  "metodo": "Global",
+  "resposta": "# Evolução do Perfil de Produção do Grupo\n\nA análise dos relatórios sobre o perfil de produção do grupo revela uma trajetória consistente e multifacetada de crescimento e diversificação, que abrange áreas acadêmicas, técnicas, científicas e tecnológicas, em uma ampla variedade de temas e enfoques, refletindo maturação e fortalecimento progressivo ao longo do tempo.\n\n## Consolidação e Ampliação Temática\n\nO grupo evidenciou uma evolução contínua desde os estágios iniciais, com produção acadêmica que se expandiu desde iniciações científicas até teses de doutorado e pós-doutorado. A gama temática ampliou-se substancialmente, passando por áreas como respostas imunes, epidemiologia, doenças infecciosas (especialmente HTLV-1 e coinfecções, HIV, Zika, entre outras), saúde pública, modelagem computacional, inovação tecnológica, políticas públicas em Ciência, Tecnologia e Inovação (CT&I), além de temas sociais como empreendedorismo, gênero, cidadania e inclusão digital [Data: Reports (47, 46, 53, 55, 132, 48, 233)].\n\nEssa diversidade temática indica que o grupo não apenas ampliou o volume da produção, mas também a complexidade e a interdisciplinaridade de seus projetos. Por exemplo, no campo dos vírus retrovirais, houve transição de estudos básicos para pesquisas aplicadas e translacionais, com o desenvolvimento de testes rápidos para rastreamento de HTLV-1/2 e acompanhamento epidemiológico que tem impacto direto na saúde pública local [Data: Reports (53)].\n\n## Integração entre Pesquisa, Ensino e Inovação Tecnológica\n\nO perfil de produção evoluiu em direção a uma maior integração entre pesquisa acadêmica, formação de recursos humanos e inovação tecnológica. Isso se reflete em um aumento significativo na orientação de trabalhos acadêmicos em diferentes níveis, desde iniciação científica até doutorado e pós-doutorado, assim como na atuação consolidada em bancas examinadoras e eventos científicos nacionais e internacionais [Data: Reports (46, 55, 23, 79, 126)].\n\nParalelamente, a produção tecnológica ganhou relevância por meio de desenvolvimento e patenteamento de softwares, sistemas computacionais e dispositivos aplicados a problemas reais em saúde pública, educação, energia renovável, inovação social e robótica educacional. Destacam-se patentes como o Sistema de Gerenciamento de Dados de Casos de HTLV (SGHTLV) e softwares para acompanhamento de leitos hospitalares durante a pandemia de COVID-19, evidenciando o uso de tecnologias modernas, inclusive inteligência artificial e deep learning [Data: Reports (37, 38, 14, 192, 188)].\n\n## Fortalecimento de Redes Colaborativas e Maturidade\n\nA evolução do perfil passa também pela consolidação de redes colaborativas nacionais e internacionais, incluindo parcerias institucionais entre universidades, centros de pesquisa como Fiocruz, UNEB, UFBA e instituições técnicas como SENAI CIMATEC. A participação em eventos científicos, organização de conferências, prêmios acadêmicos e a realização de projetos de inovação tecnológica demonstram maior visibilidade, maturidade e impacto social das produções [Data: Reports (134, 25, 192, 42, 49)].\n\nAlém disso, o grupo ampliou sua integração multidisciplinar, envolvendo áreas da saúde, engenharia, ciências sociais, computação e educação, o que fortalece não apenas a abrangência dos temas, mas o potencial para soluções inovadoras e aplicadas com impacto direto em políticas públicas e inovação social [Data: Reports (21, 27, 44, 22, 33)].\n\n## Resposta Adaptativa a Desafios Emergentes\n\nO perfil de produção do grupo reflete também uma capacidade de adaptação frente a desafios emergentes, em particular a pandemia de COVID-19. Houve uma rápida mobilização para a produção científica e tecnológica, com desenvolvimento de softwares para monitoramento e gestão hospitalar, fabricação digital de equipamentos de proteção individual, e ampliação da divulgação científica para o público mais amplo. Esta resposta demonstra a maturidade da rede ao incorporar questões sociais e científicas urgentes, conectando pesquisa e inovação com a realidade sanitária e políticas públicas [Data: Reports (47, 79, 38, 93)].\n\n## Produção Intelectual e Formação Acadêmica\n\nEm termos de produção intelectual, o grupo aumentou significativamente seu volume de publicações em artigos científicos, capítulos de livros, livros organizados, além de dissertações e teses defendidas. Essa produção de conhecimento consolidado acompanha a formação contínua de pesquisadores e a ampliação do impacto acadêmico regional, nacional e internacional [Data: Reports (74, 49, 57, 99)].\n\n---\n\n# Considerações Finais\n\nDe modo geral, o perfil de produção do grupo evoluiu de maneira robusta, saindo de um patamar incipiente, focado em temas específicos e produção acadêmica fragmentada, para um modelo integrado e amadurecido que combina pesquisa científica de alto nível, inovação tecnológica, formação de recursos humanos qualificados e impacto social significativo. Essa trajetória indica que o grupo deverá continuar crescendo e ampliando seu alcance, consolidando-se como referência em diversas áreas e aumentando sua contribuição para a ciência, tecnologia e políticas públicas na Bahia e no Brasil.\n\n[Data: Reports (47, 53, 46, 25, 192, +more)]",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q17",
+  "classe": "Análise aberta",
+  "pergunta": "Como o perfil de produção do grupo evoluiu ao longo do tempo?",
+  "metodo": "Local",
+  "resposta": "Não há informações específicas nos dados fornecidos que detalhem a evolução temporal do perfil de produção do grupo em questão. Contudo, é possível destacar algumas contribuições relevantes ligadas a membros deste grupo e suas áreas de atuação que indicam níveis de produção e envolvimento acadêmico em diferentes períodos.\n\nPor exemplo, sabe-se que Eduardo Manuel de Freitas Jorge é autor de trabalhos importantes, como o artigo \"IMPRESSÃO 3D: DA PESQUISA AO SETOR PRODUTIVO UM ESTUDO EXPLORATÓRIO SOBRE SUA EVOLUÇÃO HISTÓRICA, ORIGEM, TECNOLOGIAS, APLICAÇÕES E INOVAÇÕES\" publicado em 2022. Este trabalho representa uma produção científica significativa no campo da manufatura aditiva, que tem sido foco de pesquisa e inovação recentes, evidenciando a atuação do grupo em temas tecnológicos contemporâneos.\n\nAlém disso, em 2025 foi apresentado um resumo intitulado \"ANÁLISE TEMÁTICA DA PRODUÇÃO CIENTÍFICA DO INCITE INDÚSTRIA 4.0 (2021-2024) COM APOIO DO SISTEMA DERIVADO DO SIMCC\" no XV ProspeCT&I | IX Congresso Internacional PROFNIT, com a participação de autores do grupo. Este indicativo sugere que entre 2021 e 2024 o grupo dedicou-se intensamente à produção científica na área de Indústria 4.0, empregando ferramentas derivadas de sistemas computacionais para análise acadêmica, o que demonstra um perfil orientado à inovação e análise crítica da própria produção científica.\n\nTambém é possível observar que os membros do grupo participam de eventos e publicações variadas desde pelo menos 2022 até 2025, com atuação em múltiplos temas que abrangem desde engenharia de produção, inovação tecnológica até a aplicação de metodologias de análise semântica e acessibilidade.\n\nCom base nessas observações, pode-se inferir que o perfil de produção do grupo tem evoluído para uma atuação mais interdisciplinar e enfocada em temas atuais como a Indústria 4.0 e tecnologias emergentes, além de uma preocupação com a análise e gestão do conhecimento científico dentro do próprio meio acadêmico.\n\nPara uma análise mais detalhada da evolução temporal do perfil de produção, seria necessário dispor de dados quantitativos e qualitativos sobre número de publicações, áreas de atuação e impacto científico ao longo dos anos, o que não está disponível na base atual.\n\n[Data: Entities (1582, 1298, 1855); Relationships (3299, 3518, 3298, 3297, 3519)]",
+  "nota": {
+   "relevancia": 4,
+   "acuracia": 5,
+   "completude": 4,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q17",
+  "classe": "Análise aberta",
+  "pergunta": "Como o perfil de produção do grupo evoluiu ao longo do tempo?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "O perfil de produção do grupo, representado principalmente pelos currículos de Aloisio Santos Nascimento Filho e Eduardo Manuel de Freitas Jorge, evidencia uma evolução significativa em termos de atuação profissional, produção acadêmica e desenvolvimento técnico ao longo dos anos.\n\n### Trajetória Profissional e Técnica\n\nAloisio Santos Nascimento Filho tem uma trajetória marcada por experiências contínuas em áreas ligadas à gestão, tecnologia da informação e ensino superior. Inicialmente, entre 1992 e 1996, atuou como programador de computadores no setor de recursos humanos e desenvolveu sistemas de controle de estoque e vendas. Posteriormente, em empresas industriais como Indeba, ocupou cargos gerenciais ligados à infraestrutura de TI, implantação de sistemas integrados de gestão (ERP) e gestão da qualidade, até chegar ao setor acadêmico, onde passou a exercer a função de professor assistente e, mais recentemente, professor adjunto no Centro Universitário SENAI CIMATEC [Data: Sources (2)].\n\nJá Eduardo Manuel de Freitas Jorge possui uma vivência ampla tanto no setor privado, atuando em coordenação e análise de sistemas em empresas como Banco Bilbao Viscaya do Brasil, Exe Sistemas e Plandados Informática, quanto no meio acadêmico, onde seu envolvimento inclui desde o ensino em graduação até a coordenação de projetos de pesquisa e desenvolvimento. Sua atuação na Universidade do Estado da Bahia destaca-se pelo desenvolvimento de linhas de pesquisa em gerenciamento de dispositivos, interface homem-computador e desenvolvimento para dispositivos móveis, além da coordenação de projetos de inovação e pesquisa, como o desenvolvimento de software de diagnóstico e sistemas para mídia interativa [Data: Sources (74, 76, 80, 87)].\n\n### Produção Acadêmica e Científica\n\nNo âmbito acadêmico, Aloisio Santos Nascimento Filho tem se destacado pela publicação de capítulos de livros relevantes, particularmente em temas relacionados à cadeia de suprimentos automotiva, eficiência energética no setor automotivo, consumo sustentável e estratégias em burocracias profissionais. Ressalta-se também sua participação em obras sobre ferramentas de business intelligence aplicadas à gestão pública, especialmente no contexto da pandemia da COVID-19, o que indica uma adaptação do grupo a temas contemporâneos e de grande impacto social [Data: Sources (36)].\n\nEduardo Manuel de Freitas Jorge também possui uma produção diversificada, incluindo capítulos de livros voltados para a educação, turismo comunitário e tecnologias emergentes, além de artigos em revistas técnicas como a Java Magazine, abordando temas como web semântica, segurança e aplicações multimídia. Destacam-se seus desenvolvimentos em software, patenteando ferramentas como o Goon: Semantic Search e frameworks para persistência de objetos, o que demonstra um forte vínculo com a inovação tecnológica e a pesquisa aplicada [Data: Sources (115)].\n\n### Participação em Projetos e Orientações\n\nA evolução do grupo é ainda evidenciada pela crescente participação em projetos de pesquisa e extensão. Aloisio tem orientado trabalhos de conclusão e iniciação científica em áreas correlatas à engenharia mecânica e produção, com temas atuais como a viabilidade econômica de projetos fotovoltaicos e gestão por indicadores em hospitais. Também completou formações complementares relacionadas à qualidade e inteligência artificial [Data: Sources (55)].\n\nPor sua vez, Eduardo gerencia projetos em desenvolvimento de aplicativos móveis, capacitação em fabricação digital e robótica educacional, e coordena iniciativas de inovação como o Fab Lab Uneb. Ele é responsável por projetos que exploram a integração entre tecnologia, educação e comunidade acadêmica, incluindo a criação de plataformas para análise da produção científica, refletindo uma progressiva ampliação do escopo do grupo para além do desenvolvimento técnico para áreas de gestão de conhecimento e inovação [Data: Sources (76, 80, 87)].\n\n### Conclusão\n\nEm suma, o grupo apresentou uma clara evolução desde atividades técnicas pontuais e ligadas ao desenvolvimento de software e sistemas, expandindo sua atuação para cargos gerenciais, docência, produção científica consolidada e coordenação de projetos inovadores. Ambas as trajetórias refletem amadurecimento profissional e acadêmico, com crescente diversificação temática e um alinhamento com as demandas contemporâneas de tecnologia aplicada à indústria, educação e gestão pública [Data: Sources (2, 36, 55, 74, 76, 80, 87, 115)].",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q18",
+  "classe": "Análise aberta",
+  "pergunta": "Que lacunas ou oportunidades de pesquisa o grupo poderia explorar a partir do que já faz?",
+  "metodo": "Global",
+  "resposta": "# Oportunidades e Lacunas de Pesquisa Identificadas para os Grupos\n\nA partir dos relatórios analisados, diversos grupos apresentam oportunidades significativas para expandir e aprofundar suas áreas de pesquisa, aproveitando suas bases consolidadas e expertise multidisciplinares. As principais lacunas e possibilidades de inovação concentram-se na integração interdisciplinar, aplicação de tecnologias emergentes como inteligência artificial e aprendizado de máquina, e ampliação do impacto social e clínico das pesquisas.\n\n---\n\n## 1. Integração de Inteligência Artificial e Modelagem Computacional\n\nMuitos grupos têm uma forte atuação em áreas digitais, modelagem computacional e saúde pública, mas ainda podem ampliar a aplicação de técnicas avançadas de inteligência artificial (IA) para fortalecer suas pesquisas e desenvolver soluções inovadoras. Por exemplo, a Rede de Pesquisa em Biomotricidade Digital e Modelagem Computacional pode aprofundar estudos na interface entre biomotricidade digital e IA para monitoramento remoto e reabilitação personalizada de doenças neurodegenerativas, ampliando o uso de softwares integrados com dispositivos vestíveis e algoritmos preditivos [Data: Reports (123, 6, 2, 108, +more)].\n\nA modelagem matemática aplicada a epidemiologia, como na Rede de Modelagem Matemática e Epidemiologia na Bahia, poderia explorar tecnologias emergentes para análise espacial e temporal da transmissão de doenças transmissíveis urbanas, utilizando aprendizado de máquina para criar ferramentas preditivas em tempo real que apoiem políticas públicas [Data: Reports (170, 125, 2)].\n\nAlém disso, há oportunidade para desenvolver sistemas híbridos que integrem modelos matemáticos com big data e IA generativa, particularmente aplicados à saúde pública, educação e sustentabilidade [Data: Reports (194, 92, 108, 273)].\n\n---\n\n## 2. Expansão das Pesquisas em Coinfecções Virais e Imunologia\n\nOs grupos focados em imunologia, HTLV-1 e coinfecções apresentam bases sólidas, mas podem aprofundar estudos sobre mecanismos moleculares específicos, aspectos clínicos detalhados e terapias inovadoras. Há oportunidade para explorar coinfecções emergentes, interações imunológicas complexas e seus impactos a longo prazo, especialmente integrando dados genômicos com modelagem computacional para prever respostas imunológicas e evolução das doenças [Data: Reports (44, 50, 66, 46, 49, +more)].\n\nOs estudos em coinfecções entre HTLV-1, tuberculose, HIV, Zika e outras arboviroses podem se beneficiar do desenvolvimento de intervenções terapêuticas inovadoras baseadas em biomarcadores moleculares e estratégias integradas que conectem pesquisa básica e clínica, incluindo a ampliação do uso de testes rápidos e monitoramento digital [Data: Reports (55, 57, 53, 148, 42, +more)].\n\n---\n\n## 3. Aplicação e Expansão de Tecnologias Assistivas e Robótica Educacional\n\nGrupos que atuam em robótica educacional, fabricação digital, cultura maker e tecnologias assistivas podem explorar a ampliação do impacto social dessas tecnologias, especialmente para populações vulneráveis. Há possibilidade para desenvolver dispositivos assistivos personalizados, ampliar a inclusão digital por meio de soluções inovadoras como impressão 3D e robótica adaptativa, e integrar essas abordagens com políticas públicas e educação inclusiva [Data: Reports (114, 21, 27, 28, 25)].\n\nA inteligência artificial pode ser mais amplamente aplicada para personalizar experiências educacionais e melhorar a adaptação de sistemas para múltiplas deficiências, como nas interfaces de softwares de rastreamento ocular ou de jogos educativos com recursos em Braille [Data: Reports (74, 20, 114)].\n\n---\n\n## 4. Sustentabilidade, Energias Renováveis e Inovação Tecnológica\n\nRedes dedicadas a energias renováveis e sustentabilidade encontram oportunidades em integrar inteligência artificial para otimizar microrredes, sistemas fotovoltaicos e tecnologias híbridas. Além disso, a aplicação de machine learning para modelagem preditiva e gestão ambiental pode ampliar o impacto das pesquisas, contribuindo para políticas públicas climáticas e desenvolvimento tecnológico sustentável em contextos rurais e urbanos [Data: Reports (188, 184, 196, 29)].\n\nA ampliação das parcerias internacionais e interdisciplinaridade pode potencializar o desenvolvimento de soluções adaptadas às necessidades locais, fortalecendo a inovação em base social e ambiental [Data: Reports (184, 92)].\n\n---\n\n## 5. Expansão das Pesquisas em Saúde Pública e Tecnologias Digitais\n\nDiversos grupos com forte atuação em saúde pública podem explorar a aplicação ampliada de ferramentas digitais como softwares de gestão hospitalar, plataformas de monitoramento em tempo real e análise preditiva para outras doenças além da COVID-19, ampliando a vigilância epidemiológica e resposta a emergências sanitárias futuras [Data: Reports (233, 17, 38)].\n\nExiste ainda potencial para integrar aspectos socioeconômicos, comunicação de riscos e tecnologias sociais para fortalecer o engajamento comunitário e a adesão às políticas de saúde, especialmente em populações vulneráveis afetadas por vírus emergentes e doenças tropicais [Data: Reports (39, 253, 60)].\n\n---\n\n## 6. Ampliação das Colaborações Interdisciplinares e Transdisciplinares\n\nHá uma clara oportunidade para aumentar a integração entre diferentes áreas — como neurociência, física aplicada, biomedicina, epidemiologia, modelagem computacional e ciências sociais — com vistas a gerar pesquisas que combinem aspectos biológicos, ambientais e sociais das doenças e fenômenos estudados. Isto poderá fortalecer a produção científica e o impacto social, como ilustrado pela proposta de expansão de estudos em interfaces cérebro-computador, reabilitação motora com realidade virtual e análise fractal aplicada a doenças neurológicas [Data: Reports (6, 156, 30, 22)].\n\n---\n\n# Considerações Finais\n\nAs lacunas indicadas convergem para uma agenda futura marcada pela inovação tecnológica aplicada a contextos sociais e clínicos diversos, utilização avançada de inteligência artificial e modelagem computacional, e a busca por abordagens multidisciplinares que aumentem a relevância e aplicabilidade das pesquisas. Além disso, a incorporação de políticas públicas, inclusão social e sustentabilidade figura como eixo transversal para ampliar o alcance e o impacto das investigações conduzidas pelos grupos.\n\nEssa orientação permitirá não só fortalecer a produção científica como também produzir benefícios concretos para a sociedade, contribuindo com soluções que respondam às demandas regionais e globais atuais [Data: Reports (2, 6, 44, 114, 123, +more)].",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q18",
+  "classe": "Análise aberta",
+  "pergunta": "Que lacunas ou oportunidades de pesquisa o grupo poderia explorar a partir do que já faz?",
+  "metodo": "Local",
+  "resposta": "# Lacunas e Oportunidades de Pesquisa para o Grupo PESQUISA APLICADA E INOVAÇÃO\n\nO grupo \"Pesquisa Aplicada e Inovação\", liderado por Eduardo Manuel de Freitas Jorge na Universidade do Estado da Bahia (UNEB), apresenta uma forte atuação em várias frentes, como inovação, mapeamento de competências, desenvolvimento de soluções baseadas em inteligência artificial generativa, educação Maker, e gestão da inovação. A partir das informações disponíveis sobre seus projetos e produções acadêmicas, é possível identificar algumas lacunas e oportunidades que o grupo poderá explorar para ampliar seu impacto científico e social.\n\n## 1. Expansão da Integração entre Pesquisa, Inovação e Transferência Tecnológica\n\nUm dos projetos em andamento no grupo é o \"Mapeamento de grupos de pesquisas e pesquisas realizadas com potencial inovador na UNEB\", cujo objetivo central é identificar e dinamizar as atividades inovadoras na universidade, envolvendo também proteção à propriedade intelectual e transferência de tecnologia. Uma oportunidade importante seria aprofundar essa integração para criar mecanismos de aceleração e maior efetividade na transferência tecnológica, especialmente fortalecendo parcerias com o setor produtivo local e regional. A gestão da inovação, foco de outro projeto, poderia ser potencializada por estudos que contemplem a implementação de modelos colaborativos e monitoramento de resultados, o que ainda parece ter espaço para avanços.\n\n## 2. Aplicação e Desenvolvimento de Inteligência Artificial Generativa para Pesquisa Acadêmica\n\nO grupo desenvolve trabalhos inovadores relacionados a soluções baseadas em IA generativa para mapeamento e consulta das competências dos pesquisadores, como evidenciado pelo projeto \"Solução para mapeamento e consulta das competências dos pesquisadores baseado em IA generativa versão 4.0\". Apesar dos avanços, há oportunidades para ampliar a aplicação dessas tecnologias em outras áreas, como análise preditiva para inovação, suporte à criação científica colaborativa, e otimização de processos de validação e avaliação científica. Investir em metodologias que incorporem IA para integração de dados heterogêneos pode elevar a eficácia das pesquisas aplicadas conduzidas pelo grupo.\n\n## 3. Potencial para Educação Científica e Tecnológica em Ambiente Maker\n\nO projeto que envolve o uso de kits de robótica ressiginificados por estudantes do ensino médio ressalta uma atuação no campo da educação Maker Cognitivo. Ainda há uma oportunidade significativa para expandir essa linha de pesquisa, explorando ferramentas para ampliar o acesso e a inclusão, por exemplo, integrando metodologias de desenvolvimento colaborativo e aprendizagem baseada em projetos para diferentes contextos educacionais. A articulação com laboratórios maker e redes interdisciplinares em territórios escolares, como na Rede-ICTITE coordenada por membros do grupo, pode ser aprofundada para gerar dados e metodologias inovadoras para políticas educacionais.\n\n## 4. Foco em Pesquisa Aplicada com Impactos Sociais e Regionais\n\nO grupo pode também ampliar seu foco em estudos aplicados que considerem impactos sociais e regionais da inovação, como estão fazendo projetos dirigidos ao terceiro setor, agricultura familiar, e bioprospecção para saúde da população negra da Bahia. Estudos interdisciplinres que integrem inovação tecnológica, sustentabilidade e desenvolvimento socioeconômico local podem ser caminhos estratégicos para aumentar a relevância e a capilaridade das pesquisas.\n\n## 5. Comunicação Acessível e Inclusiva na Ciência Aplicada\n\nOutro tema emergente em sues trabalhos é a acessibilidade na comunicação científica, inclusive com propostas metodológicas voltadas a mídias digitais para grupos de pesquisa aplicada. Há a possibilidade de aprofundar essa linha por meio de pesquisas que avaliem efetividade das estratégias e desenvolvam ferramentas para democratizar o acesso ao conhecimento científico em múltiplos formatos e para diversos públicos, considerando também tecnologias assistivas e inclusão digital.\n\n---\n\nEm síntese, o grupo tem ampla expertise em inovação, pesquisa aplicada, inteligência artificial e educação tecnológica. As oportunidades mais promissoras residem na consolidação e ampliação da integração entre pesquisa, inovação e transferência tecnológica; no avanço e diversificação das aplicações de IA generativa; na expansão das metodologias educacionais Maker; no aprofundamento das pesquisas de impacto social e regional; e no aperfeiçoamento da comunicação científica acessível.\n\nEssas abordagens contribuiriam para fortalecer o potencial inovador do grupo, ampliar sua contribuição para a sociedade e formar redes colaborativas robustas, alinhadas com as demandas contemporâneas de ciência, tecnologia e inovação [Data: Entities (1790, 1114, 1354, 180, 8022, 8019)].\n\nSe desejar, posso ajudar a detalhar possíveis linhas de pesquisa ou potenciais parcerias estratégicas que o grupo poderia buscar.",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q18",
+  "classe": "Análise aberta",
+  "pergunta": "Que lacunas ou oportunidades de pesquisa o grupo poderia explorar a partir do que já faz?",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "# Análise das Lacunas e Oportunidades de Pesquisa do Grupo\n\nO grupo de pesquisa envolvendo Aloisio Santos Nascimento Filho, Eduardo Manuel de Freitas Jorge, Hugo Saba Pereira Cardoso e José Garcia Vivas Miranda desenvolve trabalhos multidisciplinares com foco em robótica educacional, modelagem computacional, inovação em saúde, análise de criminalidade, e inclusão digital, entre outros temas. A partir do portfólio de projetos existentes, é possível identificar algumas lacunas e oportunidades para futuras pesquisas que aumentem o impacto e a abrangência das suas investigações.\n\n## 1. Integração entre Saúde, Tecnologia e Inclusão Social\n\nOs projetos relacionados a tecnologias assistivas para pessoas com múltiplas deficiências, reabilitação auditiva com rastreamento ocular e inclusão sócio-digital pela metareciclagem são muito importantes [Data: Sources (8, 178, 303)]. Uma oportunidade promissora seria maior integração dessas linhas de pesquisa com os avanços em robótica educacional e impressão 3D, particularmente no desenvolvimento de dispositivos personalizados que combinem funcionalidade assistiva com baixo custo e facilidade de uso para populações vulneráveis.\n\n## 2. Ampliação do Uso de Big Data e Machine Learning\n\nO grupo já trabalha com modelagem computacional para análise de epidemias (dengue, chikungunya) e criminalidade, utilizando técnicas como redes complexas, séries temporais e machine learning [Data: Sources (8, 78, 182, 186)]. Ainda assim, existe a oportunidade de expandir o uso dessas metodologias para outras áreas sociais e ambientais, como segurança pública em cidades menores, monitoramento ambiental em áreas rurais, ou mesmo análise de padrões educacionais e econômicos com reflexos locais.\n\n## 3. Cultura Maker e Educação Tecnológica de Base\n\nA pesquisa relacionada à implementação da cultura maker e robótica nas escolas públicas tem grande relevância social e educacional [Data: Sources (8, 186)]. No entanto, poderia ser ampliada para incluir avaliações de impacto mais detalhadas, envolvendo aspectos psicológicos e sociocognitivos do aprendizado, além de estender o escopo para populações específicas, como meninas em áreas de vulnerabilidade social, para reforçar empoderamento através da tecnologia.\n\n## 4. Expansão dos Estudos em Neurociência e Cognição\n\nO projeto em andamento sobre redes funcionais cerebrais dinâmicas, carga cognitiva e modulação da dor com música revela uma fronteira avançada em neurociência aplicada [Data: Sources (306)]. Uma oportunidade seria ampliar essa linha para investigação da influência da robótica e do aprendizado maker em processos cognitivos e emocionais, investigando como essas abordagens educacionais afetam a plasticidade cerebral e o desenvolvimento cognitivo.\n\n## 5. Metodologias Interdisciplinares para Políticas Públicas\n\nO grupo possui profunda expertise em modelagem para orientação de políticas públicas na saúde e segurança [Data: Sources (8, 178)]. Uma lacuna observada está na tradução direta desses modelos em ferramentas práticas para gestores públicos, com interface amigável e capacidade de simulação em tempo real. Trabalhos que conectem modelagem teórica, análise de grandes dados e design de sistemas de apoio à decisão contribuiriam para essa necessidade.\n\n---\n\n# Considerações Finais\n\nO grupo já demonstra um conjunto robusto de pesquisas multidisciplinares com forte componente social, tecnológico e científico. As oportunidades destacadas envolvem a ampliação da integração entre linhas existentes, fortalecimento de avaliações de impacto, expansão do uso de técnicas avançadas (machine learning, big data, neurociência) e maior foco na usabilidade prática dos resultados para a sociedade.\n\nEstas direções podem levar a projetos ainda mais inovadores e com potencial para maior contribuição científica e social, reforçando o papel do grupo como referência em educação tecnológica, modelagem computacional aplicada e inclusão social [Data: Sources (8, 78, 178, 182, 186, 303, 306)].",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q19",
+  "classe": "Análise aberta",
+  "pergunta": "Resuma o perfil do grupo para um avaliador de uma agência de fomento.",
+  "metodo": "Global",
+  "resposta": "# Perfil do Grupo de Pesquisa - Resumo para Avaliação\n\nO grupo apresenta um perfil acadêmico robusto, interdisciplinar e interdisciplinar, com atuação expressiva principalmente na Bahia, envolvendo diversas instituições como a Universidade do Estado da Bahia (UNEB), Universidade Federal da Bahia (UFBA), Universidade Estadual de Feira de Santana (UEFS), Fundação Oswaldo Cruz (Fiocruz) e a Escola Bahiana de Medicina e Saúde Pública (EBMSP) [Data: Reports (210, 74, 2, 44, 49, +more)].\n\n## Líderes e Coordenação Científica\n\nO grupo é liderado por pesquisadores de destaque nacional e internacional, como Eduardo Manuel de Freitas Jorge, Hugo Saba Pereira Cardoso, Maria Fernanda Rios Grassi e José Garcia Vivas Miranda, que possuem ampla produção científica, tecnológica e acadêmica, incluindo artigos, livros, capítulos, patentes nacionais e internacionais, além de forte engajamento em orientação acadêmica e articulação interinstitucional [Data: Reports (74, 2, 44, 210, 53, +more)].\n\n## Áreas de Atuação e Linhas de Pesquisa\n\nA interdisciplinaridade é marca central do grupo, que desenvolve pesquisas e inovações nas seguintes áreas:\n\n- **Saúde e Biomedicina**: Foco em imunologia, doenças infecciosas (HTLV-1, HIV, Zika, tuberculose, Doença de Chagas, Covid-19), coinfecções, saúde pública e epidemiologia aplicada. Destaca-se a atuação na produção de conhecimento e desenvolvimento de políticas públicas na Bahia e Brasil [Data: Reports (44, 34, 53, 57, 66)].\n  \n- **Ciência da Computação e Inovação Tecnológica**: Desenvolvimento de softwares patenteados para educação, saúde pública, vigilância epidemiológica (exemplo: WEBTESTE, SGHTLV, EPIDEMICNET), robótica educacional, inteligência artificial, fabricação digital e tecnologia assistiva, evidenciando impacto social e tecnológico [Data: Reports (123, 2, 114, 193, 74)].\n\n- **Modelagem Matemática e Computacional**: Estudos aplicados à epidemiologia, modelagem de transmissão de doenças, análise de redes complexas e geociências, com contribuições para o entendimento da dinâmica de enfermidades transmissíveis em ambientes urbanos [Data: Reports (170, 125, 151, 6)].\n\n- **Neurociência e Física Aplicada**: Pesquisas interdisciplinares envolvendo neuroimagem, estados alterados de consciência, neuroreabilitação com interfaces cérebro-computador e aplicações da física na bioengenharia [Data: Reports (78, 158, 6)].\n\n- **Gestão, Empreendedorismo e Políticas Públicas de Ciência e Tecnologia**: Desenvolvimento de projetos que conectam inovação tecnológica, gestão do conhecimento, empreendedorismo regional e políticas públicas, especialmente no contexto da Bahia, promovendo inclusão social e sustentabilidade [Data: Reports (142, 3, 108)].\n\n## Produção Científica e Tecnológica\n\nO grupo possui significativa produção acadêmica, com artigos em periódicos nacionais e internacionais de alto impacto, organização de eventos científicos, participação em bancas acadêmicas, orientação de teses e dissertações, além da consolidação de uma rede colaborativa que envolve jovens pesquisadores e especialistas seniores. Também destaca-se pela obtenção e registro de patentes e software junto ao Instituto Nacional da Propriedade Industrial (INPI) e pelo desenvolvimento de tecnologias aplicadas aos setores de saúde, educação, e sustentabilidade [Data: Reports (74, 123, 125, 210, 46, +more)].\n\n## Articulação Institucional e Parcerias\n\nO grupo mantém parcerias estratégicas com grandes instituições públicas, privadas e internacionais, além de órgãos governamentais e empresas como Ford, Embraer e Fiocruz. Essas parcerias fortalecem a capacidade de articulação entre a academia, o setor produtivo e o poder público, facilitando a aplicação prática dos resultados da pesquisa em políticas públicas, inovação tecnológica e desenvolvimento regional [Data: Reports (74, 53, 160, 231)].\n\nO financiamento de agências como Fundação de Amparo à Pesquisa do Estado da Bahia (FAPESB), Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES) e CNPq tem sido fundamental para assegurar a continuidade de projetos, bolsas de estudo e intercâmbios científicos, garantindo a sustentabilidade e o fortalecimento do grupo [Data: Reports (170, 142)].\n\n## Impacto e Relevância Social\n\nO grupo demonstra elevada capacidade de gerar impacto social por meio da integração entre pesquisa básica, aplicada e inovação tecnológica. Destacam-se iniciativas para o controle de doenças de grande relevância pública, desenvolvimento de tecnologias assistivas e educacionais inclusivas, promoção da inclusão digital, gestão de leitos hospitalares em pandemia e fomento ao empreendedorismo tecnológico regional, alinhando atividades acadêmicas com demandas sociais reais [Data: Reports (233, 115, 108, 74, 2)].\n\n---\n\n# Considerações Finais\n\nEsse grupo de pesquisa configura-se como uma rede acadêmica consolidada, interdisciplinar e estratégica, com forte atuação em saúde pública, computação aplicada, inovação tecnológica e políticas sociais. Seu perfil mostra maturidade científica, capacidade de articulação institucional e potencial para desenvolver soluções inovadoras com impacto regional e nacional, o que justifica plenamente seu suporte e fomento por agências ligadas ao avanço científico e tecnológico no Brasil [Data: Reports (210, 74, 2, 44, 53, +more)].",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ },
+ {
+  "id": "q19",
+  "classe": "Análise aberta",
+  "pergunta": "Resuma o perfil do grupo para um avaliador de uma agência de fomento.",
+  "metodo": "Local",
+  "resposta": "# Perfil do Grupo para Avaliação em Agência de Fomento\n\n## Atuação e Experiência Técnica\n\nO grupo apresenta sólida experiência em assessoria e consultoria técnica, com ênfase na estruturação de agências de inovação, desenvolvimento de projetos técnicos e revisão de propostas para fomento à pesquisa. Destaca-se a participação efetiva na **Estruturação da Agência UNEB de Inovação**, trabalho que contou com contribuições de diversos membros do grupo e que está disponível de forma irrestrita, demonstrando transparência e rigor técnico [Data: Entities (1993, 3342), Relationships (7717, 4317, 7715)].\n\nAlém disso, o grupo tem envolvimento com avaliações técnicas em eventos e seminários, como o realizado em 2024 para a **FAPESB**, onde um dos integrantes atuou como avaliador e autor de um trabalho técnico de consultoria [Data: Entities (2041), Relationships (4423)].\n\n## Revisão de Projetos e Participação em Comitês\n\nO grupo possui integrantes atuando em funções de relevância para agentes de fomento, como revisores de projetos de fomento na **Fundação de Amparo à Pesquisa do Estado da Bahia** e em outras instituições de pesquisa, além da participação em comitês assessores para avaliação de projetos e programas. Esta experiência demonstra conhecimento profundo dos processos e requisitos das agências de fomento, facilitando a interlocução e o alinhamento com as políticas públicas de apoio à pesquisa [Data: Entities (1343, 5667, 5673), Relationships (2912, 12552, 12553)].\n\n## Propriedade Intelectual e Inovação\n\nO grupo também está envolvido com atividades relacionadas à inovação, incluindo assessoramento para registro de patentes e transferência de tecnologia, com trabalhos técnicos que tratam desse tema em instituições reconhecidas. Essas experiências consolidam o grupo como um ator atuante no ecossistema de inovação, contribuindo para o desenvolvimento tecnológico e sua proteção legal [Data: Sources (249), Relationships (4316)].\n\n## Áreas de Atuação e Parcerias\n\nDestaca-se que o grupo atua em ambientes acadêmicos e empresariais, com trabalhos que transitam entre universidades, parques tecnológicos e empresas de tecnologia. Há ainda registro de participação em bancas examinadoras e apresentações em eventos científicos e técnicos, demonstrando envolvimento com a formação acadêmica e produção de conhecimento qualificado [Data: Relationships (5313, 4396, 5312, 5314)].\n\n## Considerações Finais\n\nEste perfil evidencia que o grupo possui ampla experiência nas áreas de inovação, pesquisa aplicada e avaliação técnica de projetos, com atuação relevante em revisão e assessoria junto a agências de fomento, inovação tecnológica e desenvolvimento acadêmico. Tais características qualificam o grupo como parceiro confiável para colaborar em processos seletivos e projetos financiados por agências de fomento em diferentes níveis.\n\n---\n\nEsta análise está baseada nas informações de vínculos institucionais, publicações técnicas, participação em comitês e atuação em consultorias e estruturação de agências de inovação [Data: Entities (1343, 1993, 3342, 2041, 5667, 5673), Relationships (2912, 7717, 4317, 4423, 12553, 5313, 4396)].",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 4,
+   "completude": 5,
+   "legibilidade": 4
+  }
+ },
+ {
+  "id": "q19",
+  "classe": "Análise aberta",
+  "pergunta": "Resuma o perfil do grupo para um avaliador de uma agência de fomento.",
+  "metodo": "Basic (RAG vetorial)",
+  "resposta": "# Resumo do Perfil do Grupo para Avaliação de Agência de Fomento\n\nO grupo liderado por Eduardo Manuel de Freitas Jorge é composto por pesquisadores dedicados ao desenvolvimento de soluções tecnológicas e análise de dados acadêmicos, com forte foco em inovação, governança de dados, gestão do conhecimento e integração de plataformas digitais. O grupo atua em diversas instituições importantes, como SENAI Cimatec, Universidade do Estado da Bahia (UNEB) e Fiocruz, destacando-se pela multidisciplinaridade e abrangência de seus projetos.\n\n## Linhas de Pesquisa e Projetos\n\nEntre os projetos emblemáticos do grupo, destacam-se:\n\n- **IAPÓS: Plataforma para apoiar gestores e a comunidade acadêmica na análise de informações sobre produção científica**, um sistema de recuperação da informação para governança e orquestração de dados acadêmicos na Universidade SENAI CIMATEC, que integra diversas bases de dados para facilitar a análise da produção científica [Data: Sources (87, 88)].\n\n- **Observatório Digital de Indicadores CTI da Bahia**, voltado para o mapeamento e consulta de competências dos pesquisadores das universidades estaduais baianas, utilizando técnicas avançadas como processamento de linguagem natural e taxonomia facetada. Este projeto possui produções relevantes, incluindo dissertações, artigos e participação em eventos acadêmicos [Data: Sources (88)].\n\n- **Mais Ciência na Escola Bahia – Rede Interdisciplinar de Ciência, Tecnologia e Inovação em Territórios Escolares (REDEICTITE)**, em desenvolvimento na Fiocruz, objetiva a integração entre ensino, extensão e pesquisa, com enfoque na formação em letramento digital, educação científica e promoção da saúde ambiental, através da implementação de laboratórios maker e clubes de ciência em escolas públicas [Data: Sources (89)].\n\n## Atuação Profissional e Colaborações\n\nEduardo Jorge atua também como revisor de periódicos e projetos de fomento para diversas instituições e eventos acadêmicos, como a Fundação de Amparo à Pesquisa do Estado da Bahia, Conselho Nacional de Desenvolvimento Científico e Tecnológico, e eventos especializados como o XXIII SBGames e SimBraRedes. Sua contribuição vai além da pesquisa, estendendo-se à consultoria técnica, pareceres científicos e assessoramento para projetos inovadores [Data: Sources (87, 88, 89)].\n\n## Produções e Consultorias Técnicas\n\nO grupo possui uma sólida produção técnica e científica que inclui:\n\n- Consultorias para elaboração e avaliação de projetos de fomento e inovação, como o apoio à escrita do edital Inova Gestão e avaliações para a Fundação de Amparo à Pesquisa do Estado da Bahia (FAPESB).\n  \n- Desenvolvimento de patentes, softwares e produtos tecnológicos, além da elaboração de protocolos de cooperação técnica internacional.\n\n- Apresentações em congressos e eventos nacionais, discutindo temas como modelagem computacional, ergonomia aplicada a plataformas digitais, e desenvolvimento de aplicações móveis [Data: Sources (135, 136)].\n\n## Orientações e Formação de Recursos Humanos\n\nO grupo orienta diversos projetos de iniciação científica com foco na utilização de técnicas avançadas de inteligência artificial generativa, mapeamento de competências e análise da produção científica das universidades da Bahia. Essas atividades contribuem para a formação de novos pesquisadores e a ampliação do impacto acadêmico do grupo [Data: Sources (164)].\n\n---\n\n## Considerações Finais\n\nO grupo evidencia um perfil consolidado em pesquisa aplicada e tecnologia, com forte relevância para o desenvolvimento científico e tecnológico regional. Sua atuação integrada em projetos interinstitucionais, aliada a uma expressiva produção técnico-científica e participação em atividades editoriais e de fomento, demonstra sua capacidade para realizar pesquisas de qualidade associadas ao desenvolvimento social e científico.\n\nEsse conjunto de características faz do grupo um promissor candidato às agências de fomento que buscam impacto social, inovação tecnológica e desenvolvimento de recursos humanos qualificados [Data: Sources (87, 88, 89, 135, 164)].",
+  "nota": {
+   "relevancia": 5,
+   "acuracia": 5,
+   "completude": 5,
+   "legibilidade": 5
+  }
+ }
+]
