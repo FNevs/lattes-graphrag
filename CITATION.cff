@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Se usar este artefato, cite-o com os metadados abaixo."
+type: software
+title: "lattes-graphrag: Aplicação de Grafo do Conhecimento com LLM: Um Experimento com Currículos Lattes de Pesquisadores"
+abstract: >-
+  Artefato do Trabalho de Conclusão de Curso em Sistemas de Informação (UNEB, 2026).
+  Pipeline que transforma currículos Lattes em XML em texto, monta um grafo do
+  conhecimento com o GraphRAG 3.1.0 e modelos do Azure OpenAI Service, valida o grafo e
+  as respostas contra o próprio XML e publica o resultado num visualizador web.
+  Orientador: Prof. Dr. Eduardo Manuel de Freitas Jorge.
+authors:
+  - family-names: "Silva"
+    given-names: "Filipe Neves"
+    affiliation: "Universidade do Estado da Bahia (UNEB)"
+repository-code: "https://github.com/FNevs/lattes-graphrag"
+url: "https://fnevs.github.io/lattes-graphrag/"
+license: MIT
+date-released: "2026-12-14"
+keywords:
+  - grafo do conhecimento
+  - GraphRAG
+  - modelos de linguagem de grande escala
+  - Plataforma Lattes
+  - busca semântica
