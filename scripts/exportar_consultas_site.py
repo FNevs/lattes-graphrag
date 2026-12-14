@@ -54,6 +54,14 @@ def main() -> None:
             saida.append(item)
     destino = RAIZ / "site" / "dados" / f"{pasta.name}.consultas.json"
     destino.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
+    # marca a versao no indice do seletor, para a pagina saber que ha consultas
+    indice = destino.parent / "versoes.json"
+    if indice.exists():
+        versoes = json.loads(indice.read_text(encoding="utf-8"))
+        for v in versoes:
+            if v.get("versao") == pasta.name:
+                v["consultas"] = True
+        indice.write_text(json.dumps(versoes, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(saida)} respostas de {len(perguntas)} perguntas -> {destino}")
 
 

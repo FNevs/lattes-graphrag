@@ -1547,6 +1547,8 @@ async function desenharConsultas(versao) {
   const cx = $("#aba-consultas");
   cx.innerHTML = '<p class="vazio">carregando…</p>';
   try {
+    const meta = estado.versoes.find((v) => v.versao === versao);
+    if (!meta || !meta.consultas) throw new Error("sem consultas nesta versao");
     const r = await fetch(`dados/${versao}.consultas.json`);
     if (!r.ok) throw new Error("sem arquivo");
     const consultas = await r.json();
@@ -1732,6 +1734,7 @@ function ligarEventos() {
   });
   ligarDivisores();
   ligarRolagens();
+  ligarAvisoDados();
 
   ligarMenuAjuda();
   $("#btn-fechar-conceitos").addEventListener("click", () => $("#conceitos").close());
@@ -1758,6 +1761,22 @@ function ligarEventos() {
   // a media query avisa sempre que cruza o limite.
   window.matchMedia("(max-width: 860px)").addEventListener("change", ajustarLayout);
   ajustarLayout();
+}
+
+/**
+ * Aviso sobre a origem dos dados: aparece ate ser fechado; fechado, fica guardado so neste
+ * navegador. O mesmo texto continua fixo na coluna lateral.
+ */
+function ligarAvisoDados() {
+  const aviso = $("#aviso-dados");
+  if (!aviso) return;
+  let fechado = false;
+  try { fechado = localStorage.getItem("aviso-dados-fechado") === "1"; } catch (e) { fechado = false; }
+  aviso.hidden = fechado;
+  $("#btn-fechar-aviso").addEventListener("click", () => {
+    aviso.hidden = true;
+    try { localStorage.setItem("aviso-dados-fechado", "1"); } catch (e) { /* sem armazenamento */ }
+  });
 }
 
 /**

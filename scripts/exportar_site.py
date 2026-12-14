@@ -196,6 +196,8 @@ def exportar(versao_dir: Path) -> dict | None:
             "entidades": len(nos), "relacoes": len(arestas),
             "comunidades": len(comunidades), "relatorios": tem_relatorios,
             "isoladas": sum(1 for n in nos if n["d"] == 0),
+            # a pagina so busca o arquivo de consultas quando ele existe (sem 404 no console)
+            "consultas": (SAIDA / f"{versao_dir.name}.consultas.json").exists(),
         },
         "pesquisadores": pesquisadores,
         "tipos": entidades["type"].value_counts().to_dict(),

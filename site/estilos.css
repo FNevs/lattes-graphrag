@@ -897,3 +897,31 @@ button.chip:focus-visible { outline: 2px solid var(--foco); outline-offset: 1px;
   cursor: help;
   white-space: nowrap;
 }
+
+/* ---------- aviso sobre a origem dos dados (site publico) ---------- */
+
+.aviso a { color: var(--foco); }
+.aviso-dados {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(760px, calc(100vw - 24px));
+  padding: 10px 10px 10px 16px;
+  background: var(--fundo-2);
+  color: var(--texto);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--realce);
+  border-radius: var(--raio-m);
+  box-shadow: var(--sombra);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.aviso-dados[hidden] { display: none; }
+.aviso-dados p { margin: 0; flex: 1; }
+.aviso-dados a { color: var(--foco); white-space: nowrap; }
+.aviso-dados .icone { flex: 0 0 auto; width: 30px; height: 30px; }

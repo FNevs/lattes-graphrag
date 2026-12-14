@@ -116,7 +116,7 @@
 
     <button class="botao-largo" id="btn-limpar">Limpar filtros</button>
 
-    <p class="aviso">Dados de currículos reais: uso local, não publicar (LGPD).</p>
+    <p class="aviso">Dados gerados automaticamente por modelo de linguagem a partir de currículos públicos da Plataforma Lattes; podem conter erros do processo; o currículo oficial é o do Lattes. <a href="https://github.com/FNevs/lattes-graphrag/issues/new?title=Pedido%20de%20corre%C3%A7%C3%A3o%20ou%20remo%C3%A7%C3%A3o&body=Informe%20o%20dado%20(pesquisador%2C%20vers%C3%A3o%20e%20entidade)%20e%20o%20que%20deve%20ser%20corrigido%20ou%20removido." target="_blank" rel="noopener">Pedir correção ou remoção</a>.</p>
   </aside>
 
   <div class="divisor" data-lado="lateral" role="separator" aria-orientation="vertical"
@@ -151,6 +151,11 @@
     <div class="aba-conteudo rolagem" id="aba-consultas"></div>
   </aside>
 </main>
+
+<aside class="aviso-dados" id="aviso-dados" role="note" hidden>
+  <p>Dados gerados automaticamente por modelo de linguagem a partir de currículos públicos da Plataforma Lattes; podem conter erros do processo; o currículo oficial é o do Lattes. <a href="https://github.com/FNevs/lattes-graphrag/issues/new?title=Pedido%20de%20corre%C3%A7%C3%A3o%20ou%20remo%C3%A7%C3%A3o&body=Informe%20o%20dado%20(pesquisador%2C%20vers%C3%A3o%20e%20entidade)%20e%20o%20que%20deve%20ser%20corrigido%20ou%20removido." target="_blank" rel="noopener">Pedir correção ou remoção</a></p>
+  <button type="button" class="icone" id="btn-fechar-aviso" aria-label="Fechar aviso" title="Fechar aviso">×</button>
+</aside>
 
 <dialog id="conceitos" class="conceitos" aria-labelledby="titulo-conceitos">
   <header>
