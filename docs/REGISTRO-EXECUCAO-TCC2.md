@@ -1,7 +1,7 @@
 # Registro de execução do TCC2
 
 Diário técnico da fase de melhoria do pipeline (a partir de 18/09/2026). Complementa
-`HANDOFF-TCC2.md` (o *porquê* e o plano) com o *que foi feito, quanto custou, o que
+`historico/HANDOFF-TCC2.md` (o *porquê* e o plano) com o *que foi feito, quanto custou, o que
 se descobriu e onde parou*. Todos os números abaixo foram lidos dos artefatos ou do
 medidor da Azure — nenhum é de memória.
 
@@ -513,7 +513,7 @@ restaurar nem subir servidor: `pg_restore -a -n <schema> -t <tabela> -f - db.dum
   legenda em blocos (configurado × artefato de extração).
 - `requirements.txt` só lista `graphrag`; faltam `matplotlib` e `igraph`/`leidenalg`
   para os scripts de figura e métricas.
-- `scripts/mapear_grafo.py`, `metricas_grafo.py` e `figura_ego.py` usam `output/` por
+- `docs/historico/scripts/mapear_grafo.py`, `scripts/metricas_grafo.py` e `scripts/figura_ego.py` usam `output/` por
   padrão, que agora fica vazio entre passos: passar `--output-dir runs/<versao>/output`.
 - Conferir a fatura da Azure (página "Educação") quando os dados aparecerem e comparar
   com a seção 6.
