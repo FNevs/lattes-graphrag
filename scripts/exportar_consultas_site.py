@@ -13,6 +13,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from privacidade import sanitizar  # noqa: E402
+
 RAIZ = Path(__file__).resolve().parents[1]
 NOME_METODO = {"global": "Global", "local": "Local", "basic": "Basic (RAG vetorial)",
                "sem_contexto": "Sem contexto (modelo sozinho)"}
@@ -39,7 +42,7 @@ def main() -> None:
             r = json.loads(arq.read_text(encoding="utf-8"))
             item = {"id": p["id"], "classe": NOME_CLASSE.get(p["classe"], p["classe"]),
                     "pergunta": p["pergunta"], "metodo": NOME_METODO.get(metodo, metodo),
-                    "resposta": r["resposta"]}
+                    "resposta": sanitizar(r["resposta"])}
             a = avaliacao.get((p["id"], metodo), {})
             if a.get("cobertura") is not None:
                 item["cobertura"] = round(a["cobertura"], 2)

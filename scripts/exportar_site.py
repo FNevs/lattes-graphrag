@@ -2,7 +2,8 @@
 
 Le apenas os .parquet de runs/<versao>/output com DuckDB: nao chama a Azure e nao
 custa nada. As arestas usam indices dos nos (arquivo menor) e os relatorios de
-comunidade vao para um arquivo separado, carregado sob demanda pela pagina.
+comunidade vao para um arquivo separado, carregado sob demanda pela pagina. Todo texto
+passa pelo filtro de privacidade (scripts/privacidade.py) antes de ser gravado.
 
 Uso:
     python scripts/exportar_site.py                      # todas as versoes em runs/
@@ -19,6 +20,8 @@ from pathlib import Path
 import duckdb
 import pandas as pd
 
+from privacidade import sanitizar, so_sobre_nascimento
+
 SAIDA = Path("site/dados")
 PRODUCOES = ("PUBLICATION", "SOFTWARE", "PROJECT")
 DESCRICOES = {
@@ -32,9 +35,9 @@ DESCRICOES = {
 
 
 def texto(valor) -> str:
-    """Converte valor de coluna (que pode ser NA do pandas) em string."""
+    """Converte valor de coluna (que pode ser NA do pandas) em string, ja filtrada."""
 
-    return "" if valor is None or pd.isna(valor) else str(valor)
+    return "" if valor is None or pd.isna(valor) else sanitizar(str(valor))
 
 
 def numero(valor) -> float:
@@ -107,10 +110,12 @@ def exportar(versao_dir: Path) -> dict | None:
     # Texto completo: cortar aqui deixava 31% das descricoes de entidade e 11% das de
     # relacao pela metade no painel do site.
     relacoes = con.sql("SELECT source, target, weight, description FROM relationships").df()
+    # relacao que so existe para dizer onde alguem nasceu nao vai para o site
+    sobre_nascimento = [so_sobre_nascimento(str(d)) if isinstance(d, str) else False for d in relacoes["description"]]
     arestas = [
         [indice[r.source], indice[r.target], round(numero(r.weight) or 1.0, 1), texto(r.description)]
-        for r in relacoes.itertuples()
-        if r.source in indice and r.target in indice
+        for r, fora in zip(relacoes.itertuples(), sobre_nascimento)
+        if r.source in indice and r.target in indice and not fora
     ]
 
     comunidades = []
@@ -210,7 +215,8 @@ def exportar(versao_dir: Path) -> dict | None:
 
     tamanho = destino.stat().st_size / 1e6
     print(f"  {versao_dir.name}: {len(nos)} nos, {len(arestas)} arestas, "
-          f"{len(comunidades)} comunidades, {len(pares)} pares de coautoria -> {tamanho:.1f} MB")
+          f"{len(comunidades)} comunidades, {len(pares)} pares de coautoria -> {tamanho:.1f} MB"
+          + (f" ({sum(sobre_nascimento)} relacoes sobre nascimento omitidas)" if any(sobre_nascimento) else ""))
     return dados["meta"]
 
 
