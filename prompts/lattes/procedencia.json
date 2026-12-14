@@ -1,0 +1,31 @@
+{
+  "graphrag": "3.1.0",
+  "modelo": "gpt-4.1-mini",
+  "dominio": "curriculos academicos da Plataforma Lattes (CNPq) de pesquisadores brasileiros: formacao, producao bibliografica e tecnica, projetos de pesquisa, orientacoes, eventos, areas de atuacao e vinculos institucionais",
+  "idioma": "Portuguese",
+  "entity_types": [
+    "person",
+    "organization",
+    "geo",
+    "event",
+    "publication",
+    "software",
+    "project",
+    "knowledge_area",
+    "course"
+  ],
+  "selecao": "random",
+  "limite": 15,
+  "tamanho_chunk_exemplos": 400,
+  "semente": 42,
+  "chunks_sorteados": 15,
+  "exemplos_gerados": 5,
+  "persona": "You are an expert in academic network analysis and bibliometrics. You are skilled at analyzing researcher curricula vitae, academic production, and institutional affiliations within large databases such as the Plataforma Lattes. You are adept at helping people map and identify the relationships, structures, and collaborations among Brazilian researchers by examining their education, research projects, publications, mentorships, and areas of expertise.",
+  "papel_relator": "A community analyst specialized in academic network analysis focused on Brazilian researchers’ Plataforma Lattes curricula vitae data. Given a dataset containing researchers’ full names and citation names, their academic formation, bibliographic and technical production, research projects, mentorships, event participations, areas of expertise, software and patent registrations, institutional affiliations, and professional activities, the analyst will map and identify relationships, collaboration patterns, and structural features within the research community. The analysis output will support academic institutions, funding agencies, and policy-makers in understanding the dynamics and impact of researcher networks, fostering evidence-based decisions on scientific collaboration and resource allocation.",
+  "desvios_do_prompt_tune": [
+    "exemplos gerados com uma conversa por chunk (bug do builder compartilhado na 3.1.0)",
+    "removida do prompt de resumo a frase: Enrich it as much as you can with relevant information from the nearby text, this is very important.",
+    "reinseridos os limites {max_length} e {max_report_length} dos prompts padrao"
+  ],
+  "curadoria_extract_graph": "exemplos few-shot substituidos em 19/09/2026 por 2 exemplos sinteticos no formato Lattes (publicacao com autores; projeto com integrantes e producoes) + instrucao de extrair apenas relacoes explicitas; versao gerada pelo LLM em runs/_evidencias-sessao-2026-09/passo2b-curadoria/"
+}

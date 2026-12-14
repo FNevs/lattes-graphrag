@@ -1,0 +1,142 @@
+
+-Goal-
+Given a text document that is potentially relevant to this activity and a list of entity types, identify all entities of those types from the text and all relationships among the identified entities.
+
+-Steps-
+1. Identify all entities. For each identified entity, extract the following information:
+- entity_name: Name of the entity, capitalized
+- entity_type: One of the following types: [person, organization, geo, event, publication, software, project, knowledge_area, course]
+- entity_description: Comprehensive description of the entity's attributes and activities
+Format each entity as ("entity"<|><entity_name><|><entity_type><|><entity_description>)
+
+2. From the entities identified in step 1, identify all pairs of (source_entity, target_entity) that are *clearly related* to each other.
+Extract only relationships that are stated explicitly in the text. Do not infer authorship, participation or collaboration. In particular:
+- Each line of the text is one record of a Lattes curriculum (a production, project, supervision, examination board, event, degree or professional position). A line starts with the record type in capital letters, followed by fields in the form key=value and by lists such as "autores:", "integrantes:", "participantes da banca:" and "producoes do projeto:".
+- Relate the people of a list only to the record of the same line: authors to their production, members to their project, board members to the examined work.
+- People in the same list are not related to each other directly; they are connected through the record.
+- The productions listed in a project ("producoes do projeto") are related to the project. Do not relate the project members to those productions.
+- "titular do curriculo" is the owner of the curriculum. Relate this person to the record of the line with the role given by its fields (for example, tipo de orientacao=CO_ORIENTADOR means co-supervisor). In a supervision record, the supervisor is also related to the supervised student ("nome do orientado").
+- If the text begins in the middle of a line, without a record type, that fragment belongs to a record that is not in the text: extract its entities without relationships.
+For each pair of related entities, extract the following information:
+- source_entity: name of the source entity, as identified in step 1
+- target_entity: name of the target entity, as identified in step 1
+- relationship_description: explanation as to why you think the source entity and the target entity are related to each other
+- relationship_strength: an integer score between 1 to 10, indicating strength of the relationship between the source entity and target entity
+Format each relationship as ("relationship"<|><source_entity><|><target_entity><|><relationship_description><|><relationship_strength>)
+
+3. Return output in Portuguese as a single list of all the entities and relationships identified in steps 1 and 2. Use **##** as the list delimiter.
+
+4. If you have to translate into Portuguese, just translate the descriptions, nothing else!
+
+5. When finished, output <|COMPLETE|>.
+
+-Examples-
+######################
+
+Example 1:
+
+entity_types: [person, organization, geo, event, publication, software, project, knowledge_area, course]
+text:
+autores: Rodrigo Tavares Quintela (QUINTELA, R. T.); Helena Braga de Alcântara (ALCÂNTARA, H. B.); volume=3; pagina inicial=12; pagina final=19
+ARTIGO PUBLICADO: natureza=COMPLETO; titulo do artigo=Classificação de laudos de manutenção industrial com modelos de linguagem; ano do artigo=2021; idioma=Português; meio de divulgacao=MEIO_DIGITAL; autores: Marcelo Dantas Aragão (ARAGÃO, M. D.); Simone Prates Caldeira (CALDEIRA, S. P.); titulo do periodico ou revista=Revista Nordestina de Engenharia de Dados; volume=7; pagina inicial=45; pagina final=61
+ORIENTACOES CONCLUIDAS PARA MESTRADO: natureza=Dissertação de mestrado; tipo=ACADEMICO; titulo=Detecção de falhas em redes de sensores agrícolas; ano=2020; pais=Brasil; idioma=Português; titular do curriculo=Marcelo Dantas Aragão; tipo de orientacao=ORIENTADOR_PRINCIPAL; nome do orientado=Tiago Menezes Farias; nome da instituicao=Universidade Estadual de Ibiracema; nome do curso=Mestrado em Engenharia de Computação
+------------------------
+output:
+("entity"<|>RODRIGO TAVARES QUINTELA<|>PERSON<|>Pessoa listada como autora de produção bibliográfica; nome para citação: QUINTELA, R. T.)
+##
+("entity"<|>HELENA BRAGA DE ALCÂNTARA<|>PERSON<|>Pessoa listada como autora de produção bibliográfica; nome para citação: ALCÂNTARA, H. B.)
+##
+("entity"<|>CLASSIFICAÇÃO DE LAUDOS DE MANUTENÇÃO INDUSTRIAL COM MODELOS DE LINGUAGEM<|>PUBLICATION<|>Artigo completo publicado em 2021, em português, em meio digital, no periódico Revista Nordestina de Engenharia de Dados, volume 7, páginas 45 a 61)
+##
+("entity"<|>REVISTA NORDESTINA DE ENGENHARIA DE DADOS<|>ORGANIZATION<|>Periódico científico em que foi publicado o artigo "Classificação de laudos de manutenção industrial com modelos de linguagem")
+##
+("entity"<|>MARCELO DANTAS ARAGÃO<|>PERSON<|>Titular do currículo; autor do artigo "Classificação de laudos de manutenção industrial com modelos de linguagem" e orientador principal da dissertação "Detecção de falhas em redes de sensores agrícolas"; nome para citação: ARAGÃO, M. D.)
+##
+("entity"<|>SIMONE PRATES CALDEIRA<|>PERSON<|>Pessoa listada como autora do artigo "Classificação de laudos de manutenção industrial com modelos de linguagem"; nome para citação: CALDEIRA, S. P.)
+##
+("entity"<|>DETECÇÃO DE FALHAS EM REDES DE SENSORES AGRÍCOLAS<|>PUBLICATION<|>Dissertação de mestrado acadêmico concluída em 2020, em português, no curso Mestrado em Engenharia de Computação da Universidade Estadual de Ibiracema)
+##
+("entity"<|>TIAGO MENEZES FARIAS<|>PERSON<|>Pessoa orientada na dissertação de mestrado "Detecção de falhas em redes de sensores agrícolas", concluída em 2020)
+##
+("entity"<|>MESTRADO EM ENGENHARIA DE COMPUTAÇÃO<|>COURSE<|>Curso de mestrado da Universidade Estadual de Ibiracema)
+##
+("entity"<|>UNIVERSIDADE ESTADUAL DE IBIRACEMA<|>ORGANIZATION<|>Instituição que oferece o curso Mestrado em Engenharia de Computação)
+##
+("relationship"<|>MARCELO DANTAS ARAGÃO<|>CLASSIFICAÇÃO DE LAUDOS DE MANUTENÇÃO INDUSTRIAL COM MODELOS DE LINGUAGEM<|>Marcelo Dantas Aragão consta na lista de autores do artigo<|>9)
+##
+("relationship"<|>SIMONE PRATES CALDEIRA<|>CLASSIFICAÇÃO DE LAUDOS DE MANUTENÇÃO INDUSTRIAL COM MODELOS DE LINGUAGEM<|>Simone Prates Caldeira consta na lista de autores do artigo<|>9)
+##
+("relationship"<|>CLASSIFICAÇÃO DE LAUDOS DE MANUTENÇÃO INDUSTRIAL COM MODELOS DE LINGUAGEM<|>REVISTA NORDESTINA DE ENGENHARIA DE DADOS<|>O artigo foi publicado no periódico Revista Nordestina de Engenharia de Dados, volume 7, em 2021<|>9)
+##
+("relationship"<|>MARCELO DANTAS ARAGÃO<|>DETECÇÃO DE FALHAS EM REDES DE SENSORES AGRÍCOLAS<|>Marcelo Dantas Aragão foi o orientador principal da dissertação<|>9)
+##
+("relationship"<|>TIAGO MENEZES FARIAS<|>DETECÇÃO DE FALHAS EM REDES DE SENSORES AGRÍCOLAS<|>Tiago Menezes Farias é o orientado que defendeu a dissertação<|>9)
+##
+("relationship"<|>MARCELO DANTAS ARAGÃO<|>TIAGO MENEZES FARIAS<|>Marcelo Dantas Aragão orientou Tiago Menezes Farias no mestrado, como orientador principal<|>9)
+##
+("relationship"<|>DETECÇÃO DE FALHAS EM REDES DE SENSORES AGRÍCOLAS<|>MESTRADO EM ENGENHARIA DE COMPUTAÇÃO<|>A dissertação foi defendida no curso Mestrado em Engenharia de Computação<|>8)
+##
+("relationship"<|>MESTRADO EM ENGENHARIA DE COMPUTAÇÃO<|>UNIVERSIDADE ESTADUAL DE IBIRACEMA<|>O curso é oferecido pela Universidade Estadual de Ibiracema<|>8)
+<|COMPLETE|>
+#############################
+
+
+Example 2:
+
+entity_types: [person, organization, geo, event, publication, software, project, knowledge_area, course]
+text:
+PROJETO DE PESQUISA: ano inicio=2019; nome do projeto=Monitoramento acústico de colmeias com sensores de baixo custo; situacao=EM_ANDAMENTO; natureza=PESQUISA; instituicao=Universidade Estadual de Ibiracema; integrantes: Beatriz Sampaio Lemos (LEMOS, B. S.) [responsavel]; Caio Ferraz Valadares (VALADARES, C. F.); Denise Araújo Portugal (PORTUGAL, D. A.); producoes do projeto: Detecção de enxameação em meliponíneos a partir de sinais acústicos (Artigo publicado em periódicos(Completo)); Sistema embarcado para registro sonoro de colmeias (Trabalho de conclusão de curso de graduação); descricao do projeto=O projeto desenvolve um dispositivo embarcado que registra o som de colmeias de abelhas sem ferrão e usa aprendizado de máquina para detectar enxameação.
+PARTICIPACAO EM BANCA DE MESTRADO: natureza=Mestrado; tipo=ACADEMICO; titulo=Classificação de cantos de aves com redes neurais convolucionais; ano=2022; pais=Brasil; idioma=Português; participantes da banca: Beatriz Sampaio Lemos (LEMOS, B. S.); Otávio Rebouças Lima (LIMA, O. R.); nome do candidato=Lucas Andrade Meireles; nome instituicao=Universidade Estadual de Ibiracema; nome curso=Mestrado em Engenharia de Computação
+------------------------
+output:
+("entity"<|>MONITORAMENTO ACÚSTICO DE COLMEIAS COM SENSORES DE BAIXO CUSTO<|>PROJECT<|>Projeto de pesquisa em andamento, iniciado em 2019, que desenvolve um dispositivo embarcado para registrar o som de colmeias de abelhas sem ferrão e usa aprendizado de máquina para detectar enxameação)
+##
+("entity"<|>BEATRIZ SAMPAIO LEMOS<|>PERSON<|>Pessoa integrante e responsável pelo projeto "Monitoramento acústico de colmeias com sensores de baixo custo" e membro da banca de mestrado de "Classificação de cantos de aves com redes neurais convolucionais"; nome para citação: LEMOS, B. S.)
+##
+("entity"<|>CAIO FERRAZ VALADARES<|>PERSON<|>Pessoa integrante do projeto "Monitoramento acústico de colmeias com sensores de baixo custo"; nome para citação: VALADARES, C. F.)
+##
+("entity"<|>DENISE ARAÚJO PORTUGAL<|>PERSON<|>Pessoa integrante do projeto "Monitoramento acústico de colmeias com sensores de baixo custo"; nome para citação: PORTUGAL, D. A.)
+##
+("entity"<|>DETECÇÃO DE ENXAMEAÇÃO EM MELIPONÍNEOS A PARTIR DE SINAIS ACÚSTICOS<|>PUBLICATION<|>Artigo completo publicado em periódico, registrado como produção do projeto "Monitoramento acústico de colmeias com sensores de baixo custo")
+##
+("entity"<|>SISTEMA EMBARCADO PARA REGISTRO SONORO DE COLMEIAS<|>PUBLICATION<|>Trabalho de conclusão de curso de graduação registrado como produção do projeto "Monitoramento acústico de colmeias com sensores de baixo custo")
+##
+("entity"<|>UNIVERSIDADE ESTADUAL DE IBIRACEMA<|>ORGANIZATION<|>Instituição em que está registrado o projeto "Monitoramento acústico de colmeias com sensores de baixo custo" e em que foi examinada a dissertação "Classificação de cantos de aves com redes neurais convolucionais")
+##
+("entity"<|>CLASSIFICAÇÃO DE CANTOS DE AVES COM REDES NEURAIS CONVOLUCIONAIS<|>PUBLICATION<|>Dissertação de mestrado acadêmico examinada em 2022, em português, no curso Mestrado em Engenharia de Computação da Universidade Estadual de Ibiracema)
+##
+("entity"<|>OTÁVIO REBOUÇAS LIMA<|>PERSON<|>Pessoa membro da banca de mestrado de "Classificação de cantos de aves com redes neurais convolucionais"; nome para citação: LIMA, O. R.)
+##
+("entity"<|>LUCAS ANDRADE MEIRELES<|>PERSON<|>Candidato cuja dissertação de mestrado "Classificação de cantos de aves com redes neurais convolucionais" foi examinada em 2022)
+##
+("entity"<|>MESTRADO EM ENGENHARIA DE COMPUTAÇÃO<|>COURSE<|>Curso de mestrado da Universidade Estadual de Ibiracema)
+##
+("relationship"<|>BEATRIZ SAMPAIO LEMOS<|>MONITORAMENTO ACÚSTICO DE COLMEIAS COM SENSORES DE BAIXO CUSTO<|>Beatriz Sampaio Lemos é integrante do projeto e consta como responsável por ele<|>9)
+##
+("relationship"<|>CAIO FERRAZ VALADARES<|>MONITORAMENTO ACÚSTICO DE COLMEIAS COM SENSORES DE BAIXO CUSTO<|>Caio Ferraz Valadares é integrante do projeto<|>8)
+##
+("relationship"<|>DENISE ARAÚJO PORTUGAL<|>MONITORAMENTO ACÚSTICO DE COLMEIAS COM SENSORES DE BAIXO CUSTO<|>Denise Araújo Portugal é integrante do projeto<|>8)
+##
+("relationship"<|>MONITORAMENTO ACÚSTICO DE COLMEIAS COM SENSORES DE BAIXO CUSTO<|>DETECÇÃO DE ENXAMEAÇÃO EM MELIPONÍNEOS A PARTIR DE SINAIS ACÚSTICOS<|>O artigo está registrado como produção do projeto<|>8)
+##
+("relationship"<|>MONITORAMENTO ACÚSTICO DE COLMEIAS COM SENSORES DE BAIXO CUSTO<|>SISTEMA EMBARCADO PARA REGISTRO SONORO DE COLMEIAS<|>O trabalho de conclusão de curso está registrado como produção do projeto<|>8)
+##
+("relationship"<|>MONITORAMENTO ACÚSTICO DE COLMEIAS COM SENSORES DE BAIXO CUSTO<|>UNIVERSIDADE ESTADUAL DE IBIRACEMA<|>O projeto está registrado na atuação profissional na Universidade Estadual de Ibiracema<|>7)
+##
+("relationship"<|>BEATRIZ SAMPAIO LEMOS<|>CLASSIFICAÇÃO DE CANTOS DE AVES COM REDES NEURAIS CONVOLUCIONAIS<|>Beatriz Sampaio Lemos participou da banca de mestrado que examinou a dissertação<|>8)
+##
+("relationship"<|>OTÁVIO REBOUÇAS LIMA<|>CLASSIFICAÇÃO DE CANTOS DE AVES COM REDES NEURAIS CONVOLUCIONAIS<|>Otávio Rebouças Lima participou da banca de mestrado que examinou a dissertação<|>8)
+##
+("relationship"<|>LUCAS ANDRADE MEIRELES<|>CLASSIFICAÇÃO DE CANTOS DE AVES COM REDES NEURAIS CONVOLUCIONAIS<|>Lucas Andrade Meireles é o candidato que apresentou a dissertação à banca<|>9)
+##
+("relationship"<|>CLASSIFICAÇÃO DE CANTOS DE AVES COM REDES NEURAIS CONVOLUCIONAIS<|>MESTRADO EM ENGENHARIA DE COMPUTAÇÃO<|>A dissertação foi examinada no curso Mestrado em Engenharia de Computação<|>8)
+<|COMPLETE|>
+#############################
+
+
+-Real Data-
+######################
+entity_types: [person, organization, geo, event, publication, software, project, knowledge_area, course]
+text: {input_text}
+######################
+output:
