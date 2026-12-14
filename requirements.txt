@@ -1,2 +1,6 @@
-graphrag
-rapidfuzz
+# GraphRAG fixado em 3.1.0: a 3.1.1 e a 3.1.2 exigem compilar dependencias em Rust no Windows.
+graphrag==3.1.0
+# leitura dos .parquet (exportar_site.py, explorar_grafo.py, validacao)
+duckdb==1.5.5
+# casamento de nomes e titulos na validacao
+rapidfuzz==3.14.6
