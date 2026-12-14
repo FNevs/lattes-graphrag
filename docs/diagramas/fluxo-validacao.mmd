@@ -1,0 +1,18 @@
+%% Fluxo da validação em duas camadas (Figura 1 da monografia).
+flowchart TB
+    xml["<b>XMLs do Lattes</b><br/>(gabarito)"]
+    grafo["<b>Grafo do GraphRAG</b><br/>(cada versão)"]
+    subgraph c1["Camada 1: o grafo contra o XML (sem custo de modelo)"]
+        direction LR
+        g1["1. Montar o gabarito:<br/>registros do XML e<br/>catálogo de pessoas"] --> g2["2. Alinhar cada entidade<br/>aos registros do XML"] --> g3["3. Medir o grafo: proveniência,<br/>tipos, fragmentação,<br/>precisão e cobertura"]
+    end
+    subgraph c2["Camada 2: as respostas às consultas"]
+        direction LR
+        p1["1. Gerar 19 perguntas<br/>com resposta tirada do XML"] --> p2["2. Responder com basic, local,<br/>global, BM25 e sem contexto"] --> p3["3. Avaliar: contra o gabarito<br/>e pelo avaliador gpt-4.1"]
+    end
+    res["<b>Resultados</b><br/>(capítulo 6 da monografia)"]
+    xml --> g1
+    grafo --> g2
+    g1 --> p1
+    g3 --> res
+    p3 --> res

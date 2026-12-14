@@ -1,0 +1,18 @@
+%% Arquitetura do pipeline (Figura 2 da monografia). Renderizado pelo GitHub no README.
+flowchart LR
+    azure["<b>Azure OpenAI Service</b><br/>gpt-4.1-mini (extração e respostas)<br/>text-embedding-3-small"]
+    fonte["<b>1. Fonte de dados</b><br/>Currículos Lattes em XML"]
+    pre["<b>2. Pré-processamento</b><br/>extract_lattes_text.py:<br/>um registro do Lattes por linha,<br/>normalização NFC"]
+    motor["<b>3. Motor GraphRAG</b><br/>Indexação offline: chunks, entidades,<br/>relações, comunidades, relatórios, embeddings<br/>Consulta online: local, global, basic"]
+    vis["<b>4. Visualização</b><br/>exportação dos Parquet para JSON<br/>e página web (site/)"]
+    art["Artefatos: Parquet (entidades, relações,<br/>comunidades, relatórios) e índice vetorial LanceDB"]
+    usuario["Usuário: perguntas<br/>em linguagem natural"]
+    val["<b>Validação</b>: grafo e respostas<br/>contra os XMLs; avaliador gpt-4.1"]
+
+    fonte --> pre --> motor --> vis
+    azure <--> motor
+    motor --> art
+    art --> vis
+    usuario <--> art
+    art --> val
+    fonte -. gabarito .-> val
